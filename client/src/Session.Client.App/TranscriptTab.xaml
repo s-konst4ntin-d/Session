@@ -1,0 +1,62 @@
+<UserControl x:Class="Session.Client.App.TranscriptTab"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Прокручивается только список; заголовок, вкладки и пояснение остаются на месте -->
+    <Grid Margin="16,12,16,12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid>
+            <TextBlock x:Name="EmptyText" Style="{StaticResource Caption}" Visibility="Collapsed"
+                       Text="Пока пусто: здесь появятся ваши реплики и реплики собеседника."/>
+            <ListBox x:Name="Rows" MinHeight="280" MaxHeight="440">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="0,4,10,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="92"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <!-- Зелёный — всегда вы (микрофон), синий — всегда собеседник (звук звонка) -->
+                            <TextBlock Text="{Binding Speaker}" FontWeight="SemiBold" VerticalAlignment="Top">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="Foreground" Value="{DynamicResource Brush.Remote}"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding IsOwn}" Value="True">
+                                                <Setter Property="Foreground" Value="{DynamicResource Brush.Mic}"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                            <TextBlock Grid.Column="1" Text="{Binding Text}" TextWrapping="Wrap">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="Foreground" Value="{DynamicResource Brush.Text}"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding IsFinal}" Value="False">
+                                                <Setter Property="FontStyle" Value="Italic"/>
+                                                <Setter Property="Foreground" Value="{DynamicResource Brush.Muted}"/>
+                                            </DataTrigger>
+                                            <!-- Отметка («— пропуск N с —», «начата новая сессия»): не реплика, курсив цветом предупреждения -->
+                                            <DataTrigger Binding="{Binding IsMark}" Value="True">
+                                                <Setter Property="FontStyle" Value="Italic"/>
+                                                <Setter Property="Foreground" Value="{DynamicResource Brush.Warning}"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Grid>
+
+        <TextBlock Grid.Row="1" Style="{StaticResource Caption}" Margin="0,8,0,0"
+                   Text="Серым курсивом показан черновик: он заменится окончательной фразой. Текст хранится только в памяти и исчезает при закрытии приложения."/>
+    </Grid>
+</UserControl>

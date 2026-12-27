@@ -1,0 +1,131 @@
+{
+ "label": "v0_baseline",
+ "model": "qwen3.8-flash-next",
+ "rows": [
+  {
+   "kind": "factual",
+   "text_head": "Как решения Конституционного Суда РФ и Верховного Суда РФ вл",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 94,
+   "header_s": 1.6075975559651852,
+   "first_text_s": 1.607598824892193,
+   "total_s": 2.78
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какой срок исковой давности установлен Гражданским кодексом ",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8443456599488854,
+   "first_text_s": 0.8443467989563942,
+   "total_s": 1.264
+  },
+  {
+   "kind": "factual",
+   "text_head": "Что такое индекс в базе данных и как он работает?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 48,
+   "header_s": 0.9584335209801793,
+   "first_text_s": 0.9584340211004019,
+   "total_s": 1.772
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какие нормативные акты регулируют обработку персональных дан",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8303754450753331,
+   "first_text_s": 0.8303763037547469,
+   "total_s": 1.411
+  },
+  {
+   "kind": "factual",
+   "text_head": "Приведите примеры из судебной практики по защите прав потреб",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 2.231561113614589,
+   "first_text_s": 2.2315616738051176,
+   "total_s": 2.91
+  },
+  {
+   "kind": "factual",
+   "text_head": "Когда вступил в силу Федеральный закон о персональных данных",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 64,
+   "header_s": 1.0071659609675407,
+   "first_text_s": 1.0071668708696961,
+   "total_s": 1.314
+  },
+  {
+   "kind": "factual",
+   "text_head": "Как работает протокол TLS при установке соединения?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8340320806019008,
+   "first_text_s": 0.8340329509228468,
+   "total_s": 1.698
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какая статистика по безработице в России за прошлый год?",
+   "valid": false,
+   "needs_answer": null,
+   "needs_search": null,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 1.041
+  },
+  {
+   "kind": "factual",
+   "text_head": "Дайте определение понятия «добросовестный приобретатель» по ",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8330016690306365,
+   "first_text_s": 0.8330025388859212,
+   "total_s": 1.391
+  },
+  {
+   "kind": "factual",
+   "text_head": "Как работает алгоритм консенсуса Raft и чем он отличается от",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8576228376477957,
+   "first_text_s": 0.8576231976039708,
+   "total_s": 1.896
+  }
+ ],
+ "summary": {
+  "factual_search_true": "3/10",
+  "everyday_search_false": "0/0",
+  "everyday_answer_true": "0/0",
+  "ack_answer_false": "0/0",
+  "format_valid": "9/10",
+  "first_text_s": {
+   "min": 0.8303763037547469,
+   "mean": 1.1115714645323653,
+   "p50": 0.8576231976039708,
+   "p95": 1.9819765342399476,
+   "max": 2.2315616738051176
+  }
+ },
+ "requests_total_after": 10
+}

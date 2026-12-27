@@ -1,0 +1,47 @@
+<Window x:Class="Session.Client.App.ErrorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Непредвиденная ошибка" Width="460" MinWidth="360" SizeToContent="Height"
+        Topmost="True" WindowStyle="None" ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen" ShowInTaskbar="False" UseLayoutRounding="True"
+        Background="{DynamicResource Brush.Bg}" Foreground="{DynamicResource Brush.Text}"
+        FontFamily="Segoe UI" FontSize="14"
+        KeyDown="Window_KeyDown">
+
+    <!-- Тёмное окно вместо системного MessageBox: стиль и цвета из Theme.xaml -->
+    <Border BorderBrush="{DynamicResource Brush.Divider}" BorderThickness="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="42"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Заголовок; за него окно можно перетащить -->
+            <Grid Grid.Row="0" Background="{DynamicResource Brush.Title}" MouseLeftButtonDown="Title_MouseLeftButtonDown">
+                <TextBlock Text="Непредвиденная ошибка" FontSize="15" FontWeight="SemiBold"
+                           Foreground="{DynamicResource Brush.Error}" Margin="16,0,0,0" VerticalAlignment="Center"/>
+            </Grid>
+
+            <StackPanel Grid.Row="1" Margin="16,14,16,0">
+                <TextBlock Style="{StaticResource Caption}" TextWrapping="Wrap"
+                           Text="Работа приложения продолжается. Если ошибка повторяется, скопируйте текст и передайте разработчику."/>
+                <ScrollViewer MaxHeight="200" VerticalScrollBarVisibility="Auto" Margin="0,10,0,0">
+                    <TextBlock x:Name="MessageText" TextWrapping="Wrap"/>
+                </ScrollViewer>
+            </StackPanel>
+
+            <Grid Grid.Row="2" Margin="16,14,16,16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="CopyInfo" Style="{StaticResource Caption}" VerticalAlignment="Center"/>
+                <Button Grid.Column="1" Content="Копировать" Padding="14,3" Margin="10,0,0,0" Click="Copy_Click"/>
+                <Button x:Name="CloseButton" Grid.Column="2" Content="Закрыть" Padding="14,3" Margin="8,0,0,0"
+                        IsDefault="True" IsCancel="True" Click="Close_Click"/>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

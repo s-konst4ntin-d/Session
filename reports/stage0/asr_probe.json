@@ -1,0 +1,204 @@
+{
+  "base_url": "http://asr.lan:9876",
+  "model": "gigaam-v3-rnnt",
+  "probe_durations_sec": [
+    10,
+    20,
+    25,
+    30,
+    45,
+    60,
+    90,
+    120
+  ],
+  "max_text_loss_ratio": 0.35,
+  "reference_text_preview": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас вопрос? Вы меня слышите? Хорошо.",
+  "lengths": [
+    {
+      "duration_sec": 10,
+      "http_status": 200,
+      "elapsed_sec": 0.88,
+      "word_count": 18,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 20,
+      "http_status": 200,
+      "elapsed_sec": 1.968,
+      "word_count": 34,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 25,
+      "http_status": 200,
+      "elapsed_sec": 2.273,
+      "word_count": 42,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 30,
+      "http_status": 200,
+      "elapsed_sec": 3.101,
+      "word_count": 49,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 45,
+      "http_status": 200,
+      "elapsed_sec": 4.419,
+      "word_count": 76,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 60,
+      "http_status": 200,
+      "elapsed_sec": 6.716,
+      "word_count": 103,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 90,
+      "http_status": 200,
+      "elapsed_sec": 8.971,
+      "word_count": 153,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    },
+    {
+      "duration_sec": 120,
+      "http_status": 200,
+      "elapsed_sec": 13.947,
+      "word_count": 201,
+      "text_loss_ratio": 0.0,
+      "ok": true
+    }
+  ],
+  "model_field": [
+    {
+      "case": "default",
+      "model_sent": "gigaam-v3-rnnt",
+      "http_status": 200,
+      "text_len": 113,
+      "error": null
+    },
+    {
+      "case": "explicit",
+      "model_sent": "gigaam-v3-rnnt",
+      "http_status": 200,
+      "text_len": 113,
+      "error": null
+    },
+    {
+      "case": "nonexistent",
+      "model_sent": "no-such-model",
+      "http_status": 200,
+      "text_len": 113,
+      "error": null
+    }
+  ],
+  "auth": {
+    "no_auth_headers": true,
+    "http_status": 200,
+    "recognized": true
+  },
+  "itn_params": [
+    {
+      "params": {
+        "itn": "false"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "itn": "0"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "punctuation": "false"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "punctuation": "0"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "normalize": "false"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "response_format": "verbose_json"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": [
+        "duration",
+        "language",
+        "segments",
+        "task"
+      ],
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": true
+    },
+    {
+      "params": {
+        "timestamp_granularities": "word"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    },
+    {
+      "params": {
+        "itn": "false",
+        "punctuation": "false"
+      },
+      "http_status": 200,
+      "text_changed": false,
+      "verbose_fields": null,
+      "sample": "Скажите, пожалуйста, когда будет готово, Вы можете повторить еще раз какой у вас",
+      "works": false
+    }
+  ],
+  "cold_start": {
+    "idle_sec": 65.0,
+    "warm_elapsed_sec": 0.305,
+    "cold_elapsed_sec": 0.306,
+    "slowdown_ratio": 1.0
+  }
+}

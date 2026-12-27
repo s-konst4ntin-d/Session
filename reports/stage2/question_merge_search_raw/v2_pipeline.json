@@ -1,0 +1,127 @@
+{
+ "label": "v2",
+ "model": "qwen3.8-flash-next",
+ "rows": [
+  {
+   "text_head": "Как решения Конституционного Суда РФ и Верховного Суда РФ вл",
+   "auto_head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"влияние решений Конституци",
+   "details_head": "DETAILS/1 {\"corrected\":true}\nКраткий ответ содержит неточность: в предоставленных источник",
+   "details_header_ok": true,
+   "first_short_s": 1.2865563919767737,
+   "sources_s": 4.550673082005233,
+   "first_details_s": 5.4458688497543335,
+   "done_s": 10.51794950896874,
+   "sources": 5,
+   "details_chars": 1746,
+   "without_sources": false,
+   "corrected": true,
+   "errors": [],
+   "search_statuses": [
+    "started",
+    "completed"
+   ]
+  },
+  {
+   "text_head": "Какой срок исковой давности установлен Гражданским кодексом ",
+   "auto_head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"срок исковой давности Граж",
+   "details_head": "DETAILS/1 {\"corrected\":false}\nОбщий срок исковой давности по Гражданскому кодексу РФ дейст",
+   "details_header_ok": true,
+   "first_short_s": 1.0456140567548573,
+   "sources_s": 4.617545811925083,
+   "first_details_s": 5.747139174956828,
+   "done_s": 9.438878147862852,
+   "sources": 5,
+   "details_chars": 1164,
+   "without_sources": false,
+   "corrected": false,
+   "errors": [],
+   "search_statuses": [
+    "started",
+    "completed"
+   ]
+  },
+  {
+   "text_head": "Что такое индекс в базе данных и как он работает?",
+   "auto_head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"что такое индекс в базе да",
+   "details_head": "DETAILS/1 {\"corrected\":false}\nИндекс действительно представляет собой вспомогательную стру",
+   "details_header_ok": true,
+   "first_short_s": 0.9963976480066776,
+   "sources_s": 4.080756740644574,
+   "first_details_s": 5.488864625804126,
+   "done_s": 9.938663306646049,
+   "sources": 5,
+   "details_chars": 1684,
+   "without_sources": false,
+   "corrected": false,
+   "errors": [],
+   "search_statuses": [
+    "started",
+    "completed"
+   ]
+  },
+  {
+   "text_head": "Какие нормативные акты регулируют обработку персональных дан",
+   "auto_head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"нормативные акты регулирую",
+   "details_head": "DETAILS/1 {\"corrected\":false}\nОсновным нормативным актом, регулирующим эту сферу, является",
+   "details_header_ok": true,
+   "first_short_s": 1.0329048843123019,
+   "sources_s": 5.308664069976658,
+   "first_details_s": 6.352405769284815,
+   "done_s": 9.925409238319844,
+   "sources": 5,
+   "details_chars": 1179,
+   "without_sources": false,
+   "corrected": false,
+   "errors": [],
+   "search_statuses": [
+    "started",
+    "completed"
+   ]
+  },
+  {
+   "text_head": "Приведите примеры из судебной практики по защите прав потреб",
+   "auto_head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"примеры судебной практики ",
+   "details_head": "DETAILS/1 {\"corrected\":false}\nВерховный Суд РФ утвердил свежий Обзор судебной практики по ",
+   "details_header_ok": true,
+   "first_short_s": 0.9896573103033006,
+   "sources_s": 2.7482507904060185,
+   "first_details_s": 3.98283773008734,
+   "done_s": 7.477839227300137,
+   "sources": 5,
+   "details_chars": 1130,
+   "without_sources": false,
+   "corrected": false,
+   "errors": [],
+   "search_statuses": [
+    "started",
+    "completed"
+   ]
+  }
+ ],
+ "summary": {
+  "details_header_ok": "5/5",
+  "with_details": "5/5",
+  "first_short_s": {
+   "min": 0.9896573103033006,
+   "mean": 1.0702260582707823,
+   "p50": 1.0329048843123019,
+   "p95": 1.2383679249323905,
+   "max": 1.2865563919767737
+  },
+  "first_details_s": {
+   "min": 3.98283773008734,
+   "mean": 5.403423229977489,
+   "p50": 5.488864625804126,
+   "p95": 6.231352450419218,
+   "max": 6.352405769284815
+  },
+  "done_s": {
+   "min": 7.477839227300137,
+   "mean": 9.459747885819525,
+   "p50": 9.925409238319844,
+   "p95": 10.402092268504202,
+   "max": 10.51794950896874
+  }
+ },
+ "requests_total_after": 50
+}

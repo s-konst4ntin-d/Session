@@ -1,0 +1,1655 @@
+{
+  "name": "claude-haiku-4-5",
+  "model": "claude-haiku-4-5-20251001",
+  "provider": "gateway",
+  "base": "https://llm-gateway.example.com/v1",
+  "extra_body": {},
+  "note": "запасной быстрый Claude",
+  "started_at": "2026-11-28T11:23:03+0000",
+  "hotkey_runs": [
+    {
+      "index": 0,
+      "question": "Ты уже отправил заказчику отчёт по миграции?",
+      "ttft": 1.0520410030148923,
+      "first_event": 1.0520249041728675,
+      "total": 1.5775561542250216,
+      "tokens_out": 20,
+      "reasoning_tokens_out": 0,
+      "chars_out": 110,
+      "tok_per_s": 95.14473537986977,
+      "completion_tok_per_s": 95.14473537986977,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 3189,
+        "total_tokens": 3239,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 50
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Нет, не отправлял. Дай мне до конца дня — мне нужно собрать финальные метрики и согласовать выводы с командой.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 1,
+      "question": "Какая сейчас версия PostgreSQL у нас в проде?",
+      "ttft": 1.2659403490833938,
+      "first_event": 1.265924720093608,
+      "total": 1.8247055262327194,
+      "tokens_out": 22,
+      "reasoning_tokens_out": 0,
+      "chars_out": 144,
+      "tok_per_s": 96.64167025492522,
+      "completion_tok_per_s": 96.64167025492522,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 3183,
+        "total_tokens": 3237,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 54
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "У нас сейчас стоит PostgreSQL версии 12, планируем обновиться на 14 в следующем квартале после завершения тестирования совместимости приложения.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 2,
+      "question": "Объясни простыми словами, чем индекс в базе данных ускоряет запросы.",
+      "ttft": 1.4385495651513338,
+      "first_event": 1.4385339547879994,
+      "total": 2.560940235853195,
+      "tokens_out": 44,
+      "reasoning_tokens_out": 0,
+      "chars_out": 315,
+      "tok_per_s": 113.15133252184238,
+      "completion_tok_per_s": 113.15133252184238,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 127,
+        "prompt_tokens": 3205,
+        "total_tokens": 3332,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 127
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Индекс — это отсортированный справочник, который база данных ведёт параллельно с самими данными. Когда ты ищешь что-то в таблице, база сначала смотрит в индекс и быстро находит, где нужные строки, вместо того чтобы проверять каждую строку подряд. Это как искать в оглавлении книги вместо чтения всех страниц подряд.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 3,
+      "question": "Во сколько мы завтра созваниваемся?",
+      "ttft": 1.1340077500790358,
+      "first_event": 1.1339919199235737,
+      "total": 1.4085244182497263,
+      "tokens_out": 11,
+      "reasoning_tokens_out": 0,
+      "chars_out": 34,
+      "tok_per_s": 69.21255502119847,
+      "completion_tok_per_s": 69.21255502119847,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 3181,
+        "total_tokens": 3200,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 19
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "В одиннадцать, как ты и предложил.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 4,
+      "question": "Сколько дней разработки ты оценил на фоновые отчёты?",
+      "ttft": 1.546346329152584,
+      "first_event": 1.5463293390348554,
+      "total": 2.651909870095551,
+      "tokens_out": 43,
+      "reasoning_tokens_out": 0,
+      "chars_out": 217,
+      "tok_per_s": 81.40644718008376,
+      "completion_tok_per_s": 81.40644718008376,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 90,
+        "prompt_tokens": 3195,
+        "total_tokens": 3285,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 90
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Около четырёх дней разработки плюс тесты, как я говорил раньше. Хочу взять это в следующий спринт вместе с кэшированием типовых выгрузок, чтобы снять основную часть претензий заказчика по времени формирования отчётов.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 5,
+      "question": "Как у нас обстоят дела с миграцией базы данных на новый кластер?",
+      "ttft": 1.113819473888725,
+      "first_event": 1.1138013140298426,
+      "total": 2.516982213128358,
+      "tokens_out": 54,
+      "reasoning_tokens_out": 0,
+      "chars_out": 317,
+      "tok_per_s": 89.08446362232857,
+      "completion_tok_per_s": 89.08446362232857,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 125,
+        "prompt_tokens": 3201,
+        "total_tokens": 3326,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 125
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Миграция запланирована на конец декабря, сейчас мы тестируем репликацию и проверяем производительность на боевых объёмах. Первичная ревью показала, что всё должно пройти гладко, но я хотел бы выделить день на полный прогон без пользователей перед финальным переносом, чтобы убедиться в отсутствии неожиданных проблем.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 6,
+      "question": "Когда планируешь закончить ревью моего пул-реквеста?",
+      "ttft": 1.1312337340787053,
+      "first_event": 1.1312147937715054,
+      "total": 2.293614147696644,
+      "tokens_out": 46,
+      "reasoning_tokens_out": 0,
+      "chars_out": 164,
+      "tok_per_s": 66.24337359602914,
+      "completion_tok_per_s": 66.24337359602914,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 77,
+        "prompt_tokens": 3193,
+        "total_tokens": 3270,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 77
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Я посмотрю его завтра с утра — сейчас заканчиваю с инцидентом очередей сообщений, но освобожусь к концу дня. Если срочно — дай знать, я могу переставить приоритеты.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 7,
+      "question": "Что решили по поводу нового тарифа для корпоративных клиентов?",
+      "ttft": 1.1151187368668616,
+      "first_event": 1.115104648284614,
+      "total": 2.283703970257193,
+      "tokens_out": 46,
+      "reasoning_tokens_out": 0,
+      "chars_out": 270,
+      "tok_per_s": 96.6981241686251,
+      "completion_tok_per_s": 96.6981241686251,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 113,
+        "prompt_tokens": 3197,
+        "total_tokens": 3310,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 113
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Я пока не обсуждал этот вопрос с командой, поэтому конкретного решения нет. Давай обозначим его отдельно — нужно понять, какие требования у нас к этому тарифу и кто должен его проработать, чтобы внести в ближайший спринт или поговорить с заказчиком на отдельной встрече.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 8,
+      "question": "Можешь напомнить, какой у нас лимит на количество запросов в минуту?",
+      "ttft": 1.1143485042266548,
+      "first_event": 1.1143308449536562,
+      "total": 2.548753639217466,
+      "tokens_out": 57,
+      "reasoning_tokens_out": 0,
+      "chars_out": 245,
+      "tok_per_s": 71.80677026833135,
+      "completion_tok_per_s": 71.80677026833135,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 3203,
+        "total_tokens": 3306,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 103
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "На свежую голову не помню точную цифру — дай мне пять минут, посмотрю в документации и напишу тебе в чат. Если срочно, могу быстро проверить в конфиге, но лучше взять актуальное значение из спецификации, чтобы ты партнёрам точную информацию дал.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 9,
+      "question": "Как настроить автоматический бэкап на продовом сервере?",
+      "ttft": 1.114480275195092,
+      "first_event": 1.1144656953401864,
+      "total": 2.153157101944089,
+      "tokens_out": 40,
+      "reasoning_tokens_out": 0,
+      "chars_out": 274,
+      "tok_per_s": 111.68055068974034,
+      "completion_tok_per_s": 111.68055068974034,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 116,
+        "prompt_tokens": 3189,
+        "total_tokens": 3305,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 116
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Это зависит от типа хранилища и текущей конфигурации. Предлагаю завтра на созвоне подробнее разобраться: покажешь мне текущую схему бэкапирования, и я подскажу, какие инструменты использовать и как это интегрировать в систему мониторинга, чтобы дежурный был в курсе статуса.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 10,
+      "question": "Почему вчера упал сервис уведомлений, разобрались уже?",
+      "ttft": 1.1037031318992376,
+      "first_event": 1.103687012102455,
+      "total": 2.466806790791452,
+      "tokens_out": 54,
+      "reasoning_tokens_out": 0,
+      "chars_out": 198,
+      "tok_per_s": 64.55855314152487,
+      "completion_tok_per_s": 64.55855314152487,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 88,
+        "prompt_tokens": 3195,
+        "total_tokens": 3283,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 88
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Да, разбирались. Оказалось, что очередь сообщений переполнилась из-за всплеска нагрузки, а обработчик не успевал их потреблять — уже прикидываем, как масштабировать. Завтра покажу детали на созвоне.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 11,
+      "question": "Какие метрики мы смотрим перед релизом новой версии?",
+      "ttft": 1.2517336918972433,
+      "first_event": 1.2517170421779156,
+      "total": 2.87118560122326,
+      "tokens_out": 64,
+      "reasoning_tokens_out": 0,
+      "chars_out": 301,
+      "tok_per_s": 74.09914385783865,
+      "completion_tok_per_s": 74.09914385783865,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 120,
+        "prompt_tokens": 3191,
+        "total_tokens": 3311,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 120
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Перед релизом смотрим стабильность пула соединений, время отклика критических эндпоинтов и наличие ошибок в бэкапах. Плюс проверяем, что алерты не срабатывают ложно и что документация обновлена для всех изменений API. Если что-то красное — откладываем релиз на понедельник, так как пятница заморожена.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 12,
+      "question": "Сколько времени занимает полный прогон интеграционных тестов?",
+      "ttft": 1.3125775270164013,
+      "first_event": 1.3125601168721914,
+      "total": 2.438323487062007,
+      "tokens_out": 44,
+      "reasoning_tokens_out": 0,
+      "chars_out": 233,
+      "tok_per_s": 84.38848849713072,
+      "completion_tok_per_s": 84.38848849713072,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 95,
+        "prompt_tokens": 3193,
+        "total_tokens": 3288,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 95
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Полный прогон занимает примерно сорок пять минут на текущей конфигурации, но мы недавно добавили параллелизм, так что в идеале можно сократить до получаса. Если нужна актуальная цифра, могу проверить на последнем запуске в пайплайне.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 13,
+      "question": "Куда мы в итоге переезжаем: в Kubernetes или остаёмся на виртуалках?",
+      "ttft": 1.2110165818594396,
+      "first_event": 1.2110000420361757,
+      "total": 2.746141836978495,
+      "tokens_out": 61,
+      "reasoning_tokens_out": 0,
+      "chars_out": 313,
+      "tok_per_s": 84.03223096606244,
+      "completion_tok_per_s": 84.03223096606244,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 129,
+        "prompt_tokens": 3209,
+        "total_tokens": 3338,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 129
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Решение пока не принято — это вопрос для следующего планерки с руководством. Но я думаю, нам нужно определиться в ближайшие две недели, потому что это повлияет на приоритеты спринта и оценку нагрузочного тестирования. Давай я подготовлю сравнение затрат и рисков для обоих вариантов, тогда будет на чём обсуждать?",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 14,
+      "question": "Кто будет ответственным за документацию по новому API?",
+      "ttft": 1.071537003852427,
+      "first_event": 1.0715207741595805,
+      "total": 2.077456939034164,
+      "tokens_out": 40,
+      "reasoning_tokens_out": 0,
+      "chars_out": 185,
+      "tok_per_s": 80.52330724051706,
+      "completion_tok_per_s": 80.52330724051706,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 81,
+        "prompt_tokens": 3183,
+        "total_tokens": 3264,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 81
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Я беру на себя, но начну не раньше четверга — до этого закрываю инцидент с очередями сообщений. Если нужно срочно, попроси аналитика собрать примеры запросов, я потом вычитаю и дополню.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 15,
+      "question": "Когда следующая встреча с заказчиком по интеграции?",
+      "ttft": 1.363990921061486,
+      "first_event": 1.363972611259669,
+      "total": 2.0602867300622165,
+      "tokens_out": 27,
+      "reasoning_tokens_out": 0,
+      "chars_out": 107,
+      "tok_per_s": 66.06387602133584,
+      "completion_tok_per_s": 66.06387602133584,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 3189,
+        "total_tokens": 3235,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 46
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Встреча запланирована на вторник в два часа дня, мы там обсудим статус по API и сроки доработок по отчётам.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 16,
+      "question": "Какой статус у задачи про оптимизацию поиска по каталогу?",
+      "ttft": 1.361731038428843,
+      "first_event": 1.3617128492332995,
+      "total": 2.368137320969254,
+      "tokens_out": 39,
+      "reasoning_tokens_out": 0,
+      "chars_out": 193,
+      "tok_per_s": 82.47166322381067,
+      "completion_tok_per_s": 82.47166322381067,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 83,
+        "prompt_tokens": 3197,
+        "total_tokens": 3280,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 83
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Честно говоря, сейчас не помню точный статус — надо мне проверить в системе задач. Могу посмотреть прямо после звонка и написать тебе, или ты можешь кинуть ссылку на задачу, если она под рукой?",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 17,
+      "question": "Нужно ли нам обновлять зависимости перед новогодними праздниками?",
+      "ttft": 1.0994078498333693,
+      "first_event": 1.0993899698369205,
+      "total": 2.460434805136174,
+      "tokens_out": 54,
+      "reasoning_tokens_out": 0,
+      "chars_out": 320,
+      "tok_per_s": 89.63819527942937,
+      "completion_tok_per_s": 89.63819527942937,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 122,
+        "prompt_tokens": 3201,
+        "total_tokens": 3323,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 122
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Обновление зависимостей перед праздниками — рискованно: если что-то сломается, дежурный будет разбираться один. Я предлагаю запланировать это на первую неделю января, когда вся команда на месте и сможет быстро отреагировать на проблемы. Если срочно нужны патчи безопасности, обновим только их с тщательным тестированием.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 18,
+      "question": "Как мы будем откатывать релиз, если что-то пойдёт не так?",
+      "ttft": 1.3099887240678072,
+      "first_event": 1.3099675038829446,
+      "total": 2.3385896142572165,
+      "tokens_out": 40,
+      "reasoning_tokens_out": 0,
+      "chars_out": 263,
+      "tok_per_s": 96.24724316714317,
+      "completion_tok_per_s": 96.24724316714317,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 99,
+        "prompt_tokens": 3199,
+        "total_tokens": 3298,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 99
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "У нас есть автоматический откат через CI/CD — развёртываем предыдущую версию одной командой, это занимает минут пять. Но перед каждым релизом надо убедиться, что база данных совместима с обеими версиями, иначе откат может оставить нас в несогласованном состоянии.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 19,
+      "question": "Есть ли у нас договорённость с подрядчиком о сроках сдачи работ?",
+      "ttft": 1.4079734683036804,
+      "first_event": 1.4079529880546033,
+      "total": 2.1571613904088736,
+      "tokens_out": 29,
+      "reasoning_tokens_out": 0,
+      "chars_out": 152,
+      "tok_per_s": 94.76928004991373,
+      "completion_tok_per_s": 94.76928004991373,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 3207,
+        "total_tokens": 3278,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 71
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "Нет, мы этот вопрос не обсуждали на нашей встрече. Уточни, о каком именно подрядчике и какой работе идёт речь — я проверю документы и расскажу о сроках.",
+      "header_done": null,
+      "answer_ttft": null,
+      "header_ok": null,
+      "header": null,
+      "expected_needs_answer": null,
+      "think_tag_in_content": false
+    }
+  ],
+  "auto_runs": [
+    {
+      "index": 0,
+      "question": "Что входит в минимальный объём работ для следующего спринта?",
+      "ttft": 1.3476803819648921,
+      "first_event": 1.3476676819846034,
+      "total": 3.4155681799165905,
+      "tokens_out": 81,
+      "reasoning_tokens_out": 0,
+      "chars_out": 402,
+      "tok_per_s": 81.24231893355567,
+      "completion_tok_per_s": 81.24231893355567,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 168,
+        "prompt_tokens": 3451,
+        "total_tokens": 3619,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 168
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nМинимально нужно взять оптимизацию тяжёлых отчётов — разбор десяти самых медленных запросов и оценка эффекта от индексов, плюс реализация фоновой очереди для выгрузок за год, чтобы уложиться в пять минут. Ещё пересмотр пороговых значений алертов и прогнозирующий алерт по скорости роста диска — это критично после инцидента с бэкапом.",
+      "header_done": 1.5414964510127902,
+      "answer_ttft": 1.541531230788678,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 1,
+      "question": "Как быстро мы сможем добавить двухфакторную аутентификацию?",
+      "ttft": 1.392734247725457,
+      "first_event": 1.392721707932651,
+      "total": 2.556260763667524,
+      "tokens_out": 45,
+      "reasoning_tokens_out": 0,
+      "chars_out": 270,
+      "tok_per_s": 92.82126236079472,
+      "completion_tok_per_s": 92.82126236079472,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 108,
+        "prompt_tokens": 3461,
+        "total_tokens": 3569,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 108
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЭто зависит от текущей архитектуры аутентификации и требуемого метода 2FA — смс, приложение или ключи. Дай мне день на анализ кода, и я дам точную оценку с учётом тестов и интеграции с текущей системой.",
+      "header_done": 1.5866970159113407,
+      "answer_ttft": 1.5867361859418452,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 2,
+      "question": "Какие альтернативы рассматривали вместо текущего брокера сообщений?",
+      "ttft": 1.3331641368567944,
+      "first_event": 1.3331513879820704,
+      "total": 2.8719496028497815,
+      "tokens_out": 59,
+      "reasoning_tokens_out": 0,
+      "chars_out": 365,
+      "tok_per_s": 100.07892809191755,
+      "completion_tok_per_s": 100.07892809191755,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 154,
+        "prompt_tokens": 3463,
+        "total_tokens": 3617,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 154
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЧестно говоря, конкретных альтернатив мы не рассматривали — был инцидент с очередями, и я сейчас на нём сосредоточен. Когда разберёмся с текущей проблемой, имеет смысл провести обзор: Kafka, RabbitMQ и облачные решения. Дам тебе оценку к концу недели, если понадобится срочно отчитаться заказчику.",
+      "header_done": 1.5749428919516504,
+      "answer_ttft": 1.57498179981485,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 3,
+      "question": "Ага.",
+      "ttft": 1.1387822721153498,
+      "first_event": 1.1387691418640316,
+      "total": 1.2818887592293322,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 174.6950854861515,
+      "completion_tok_per_s": 174.6950854861515,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3417,
+        "total_tokens": 3442,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.2529605221934617,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": false,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 4,
+      "question": "Почему выбрали именно эту библиотеку для работы с PDF?",
+      "ttft": 1.1995303672738373,
+      "first_event": 1.1995155760087073,
+      "total": 1.3156586629338562,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 215.27914327780059,
+      "completion_tok_per_s": 215.27914327780059,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3453,
+        "total_tokens": 3478,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.3051631548441947,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 5,
+      "question": "Когда планируется обновление дизайна личного кабинета?",
+      "ttft": 1.177104945294559,
+      "first_event": 1.1770895351655781,
+      "total": 2.2854157723486423,
+      "tokens_out": 43,
+      "reasoning_tokens_out": 0,
+      "chars_out": 227,
+      "tok_per_s": 89.32512214388844,
+      "completion_tok_per_s": 89.32512214388844,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 99,
+        "prompt_tokens": 3449,
+        "total_tokens": 3548,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 99
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\n\nЭто не обсуждалось в нашем разговоре, и я честно не в курсе текущего статуса. Дай мне уточнить в команде дизайна — скажу тебе завтра на созвоне в одиннадцать.",
+      "header_done": 1.3568786042742431,
+      "answer_ttft": 1.356933404225856,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 6,
+      "question": "Кто из команды разбирается в настройке мониторинга лучше всех?",
+      "ttft": 1.119619398843497,
+      "first_event": 1.119607700034976,
+      "total": 2.294156523887068,
+      "tokens_out": 46,
+      "reasoning_tokens_out": 0,
+      "chars_out": 291,
+      "tok_per_s": 103.01930643146878,
+      "completion_tok_per_s": 103.01930643146878,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 121,
+        "prompt_tokens": 3459,
+        "total_tokens": 3580,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 121
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЭто вопрос про конкретных людей в команде, а я не знаю, кто у вас занимается мониторингом. Лучше спросить у тех, кто обсуждал с тобой переработку алертов и пороги — они смогут подсказать, кто в этом разбирается лучше всего.",
+      "header_done": 1.3127777460031211,
+      "answer_ttft": 1.3128032749518752,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 7,
+      "question": "Понятно.",
+      "ttft": 1.2151921014301479,
+      "first_event": 1.2151828012429178,
+      "total": 1.3621586402878165,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 170.10674806876636,
+      "completion_tok_per_s": 170.10674806876636,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3419,
+        "total_tokens": 3444,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.328707114327699,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": false,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 8,
+      "question": "Какой бюджет заложен на лицензии в следующем квартале?",
+      "ttft": 1.2103598560206592,
+      "first_event": 1.2103470959700644,
+      "total": 2.29835781827569,
+      "tokens_out": 43,
+      "reasoning_tokens_out": 0,
+      "chars_out": 328,
+      "tok_per_s": 113.97080169432701,
+      "completion_tok_per_s": 113.97080169432701,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 124,
+        "prompt_tokens": 3455,
+        "total_tokens": 3579,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 124
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\n\nЯ не знаю, какой бюджет заложен на лицензии в следующем квартале — это вне моего контекста. Уточни у финансового отдела или подними вопрос на планерке бюджетирования, так как это может быть связано с увеличением хранения логов, которое мы только что обсудили.",
+      "header_done": 1.403627801220864,
+      "answer_ttft": 1.403627801220864,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 9,
+      "question": "Нужно ли согласовывать с юристами новые условия оферты?",
+      "ttft": 1.366601092275232,
+      "first_event": 1.3665892709977925,
+      "total": 2.186398657038808,
+      "tokens_out": 31,
+      "reasoning_tokens_out": 0,
+      "chars_out": 286,
+      "tok_per_s": 129.3002133161614,
+      "completion_tok_per_s": 129.3002133161614,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 106,
+        "prompt_tokens": 3455,
+        "total_tokens": 3561,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 106
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, любые изменения в условиях оферты, включая сроки хранения данных, нужно согласовывать с юристами перед тем, как писать аудиторам. Это касается и политики хранения логов, если она влияет на договорные обязательства.",
+      "header_done": 1.561176878400147,
+      "answer_ttft": 1.5612280881032348,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 10,
+      "question": "Как мы храним секреты в пайплайне сборки сейчас?",
+      "ttft": 1.3337148819118738,
+      "first_event": 1.3336962419562042,
+      "total": 2.155929250176996,
+      "tokens_out": 30,
+      "reasoning_tokens_out": 0,
+      "chars_out": 262,
+      "tok_per_s": 125.27146687710005,
+      "completion_tok_per_s": 125.27146687710005,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 3455,
+        "total_tokens": 3558,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 103
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЧестно говоря, деталей не помню, нужно уточнить у девопса или посмотреть в документации пайплайна. Знаю, что у нас есть vault для секретов, но как именно они передаются в сборку, не скажу точно.",
+      "header_done": 1.5841966071166098,
+      "answer_ttft": 1.5842228569090366,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 11,
+      "question": "Так.",
+      "ttft": 1.2562771080993116,
+      "first_event": 1.2562657971866429,
+      "total": 1.3968346631154418,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 177.86308247273533,
+      "completion_tok_per_s": 177.86308247273533,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3415,
+        "total_tokens": 3440,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.3685582401230931,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": false,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 12,
+      "question": "Что будем делать с устаревшими серверами после миграции?",
+      "ttft": 1.191255992744118,
+      "first_event": 1.1912447027862072,
+      "total": 2.5400211326777935,
+      "tokens_out": 52,
+      "reasoning_tokens_out": 0,
+      "chars_out": 349,
+      "tok_per_s": 97.12587916265527,
+      "completion_tok_per_s": 97.12587916265527,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 131,
+        "prompt_tokens": 3449,
+        "total_tokens": 3580,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 131
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nНужно уточнить детали: речь идёт о миграции из облака в железо или между датацентрами? И какие серверы считаются устаревшими — те, что снимаем с production, или техника в конце жизни? После этого обсудим, продавать ли их, отправить на утилизацию или использовать для тестовых сред.",
+      "header_done": 1.4317320678383112,
+      "answer_ttft": 1.4317607376724482,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 13,
+      "question": "Как быстро техподдержка отвечает клиентам в среднем?",
+      "ttft": 1.3346673999913037,
+      "first_event": 1.3346481886692345,
+      "total": 2.3785869856365025,
+      "tokens_out": 41,
+      "reasoning_tokens_out": 0,
+      "chars_out": 265,
+      "tok_per_s": 97.70867545986167,
+      "completion_tok_per_s": 97.70867545986167,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 3455,
+        "total_tokens": 3557,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 102
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЧестно не помню точные цифры по среднему времени ответа — надо посмотреть в метриках поддержки или спросить у руководителя команды. Если это важно для заказчика или отчёта, я могу уточнить сегодня.",
+      "header_done": 1.5813162508420646,
+      "answer_ttft": 1.581343240570277,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 14,
+      "question": "Есть ли план по переводу мобильного приложения на новый фреймворк?",
+      "ttft": 1.1622781078331172,
+      "first_event": 1.1622637081891298,
+      "total": 2.1996168419718742,
+      "tokens_out": 40,
+      "reasoning_tokens_out": 0,
+      "chars_out": 245,
+      "tok_per_s": 99.29254216609873,
+      "completion_tok_per_s": 99.29254216609873,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 3461,
+        "total_tokens": 3564,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 103
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nКонкретного плана у нас нет, но это в бэклоге уже несколько спринтов. Давай обсудим приоритет на следующей планёрке — нужно понять, какой фреймворк и какие сроки вас интересуют.",
+      "header_done": 1.4058077721856534,
+      "answer_ttft": 1.4096536450088024,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 15,
+      "question": "Ага, понятно.",
+      "ttft": 1.2350779599510133,
+      "first_event": 1.2350623398087919,
+      "total": 1.3770440849475563,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 176.098347409347,
+      "completion_tok_per_s": 176.098347409347,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3425,
+        "total_tokens": 3450,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.3474392616190016,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": false,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 16,
+      "question": "Какие риски видишь в запуске партнёрской программы в январе?",
+      "ttft": 1.1979259420186281,
+      "first_event": 1.197910771239549,
+      "total": 3.573247849009931,
+      "tokens_out": 93,
+      "reasoning_tokens_out": 0,
+      "chars_out": 587,
+      "tok_per_s": 99.35495450337885,
+      "completion_tok_per_s": 99.35495450337885,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 236,
+        "prompt_tokens": 3455,
+        "total_tokens": 3691,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 236
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nВижу несколько рисков: во-первых, документация по API ещё не актуальна, а партнёры сразу начнут интегрироваться и наткнутся на расхождения. Во-вторых, если новогодний трафик нас перегрузит, отчёты будут медленными, и это испортит первое впечатление от программы. В-третьих, нужна стабильная система мониторинга — сейчас алерты работают неправильно, и мы можем не заметить проблемы на стороне партнёров. Предлагаю завершить API-документацию и оптимизацию отчётов перед запуском, а мониторинг переналадить на этой неделе.",
+      "header_done": 1.4444311847910285,
+      "answer_ttft": 1.444468935020268,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 17,
+      "question": "Можем ли мы масштабировать базу без остановки сервиса?",
+      "ttft": 1.4006584328599274,
+      "first_event": 1.400644764304161,
+      "total": 3.0402658148668706,
+      "tokens_out": 64,
+      "reasoning_tokens_out": 0,
+      "chars_out": 400,
+      "tok_per_s": 95.75463109212517,
+      "completion_tok_per_s": 95.75463109212517,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 157,
+        "prompt_tokens": 3455,
+        "total_tokens": 3612,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 157
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, можем — у нас настроена репликация, поэтому добавлять новые ноды можно без остановки. Но миграция данных требует аккуратности: нужно сначала прогреть реплику, а потом постепенно переводить нагрузку, чтобы не спровоцировать скачок задержек. Лучше это делать в период низкой активности, желательно согласовав с заказчиком заранее.",
+      "header_done": 1.6460839752107859,
+      "answer_ttft": 1.6461192448623478,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 18,
+      "question": "Кто согласует тексты для рассылки перед отправкой?",
+      "ttft": 1.3799547404050827,
+      "first_event": 1.3799406699836254,
+      "total": 2.4928617202676833,
+      "tokens_out": 43,
+      "reasoning_tokens_out": 0,
+      "chars_out": 295,
+      "tok_per_s": 98.84024630125026,
+      "completion_tok_per_s": 98.84024630125026,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 110,
+        "prompt_tokens": 3451,
+        "total_tokens": 3561,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 110
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nЭто нужно уточнить с командой, но обычно такие рассылки согласовывают с руководителем направления и юристом перед отправкой, особенно если это официальное письмо аудиторам. Предлагаю завтра на созвоне определить ответственного.",
+      "header_done": 1.622908289078623,
+      "answer_ttft": 1.6229457892477512,
+      "header_ok": true,
+      "header": {
+        "needs_answer": true,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": true,
+      "think_tag_in_content": false
+    },
+    {
+      "index": 19,
+      "question": "Так, дальше.",
+      "ttft": 1.1624246328137815,
+      "first_event": 1.1624124636873603,
+      "total": 1.3045291500166059,
+      "tokens_out": 5,
+      "reasoning_tokens_out": 0,
+      "chars_out": 68,
+      "tok_per_s": 175.92684942110427,
+      "completion_tok_per_s": 175.92684942110427,
+      "ok": true,
+      "empty": false,
+      "json_ok": null,
+      "error": "",
+      "response_format_supported": null,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 3423,
+        "total_tokens": 3448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "text_tokens": 25
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cached_creation_tokens": 0
+        }
+      },
+      "text": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}",
+      "header_done": 1.276157557964325,
+      "answer_ttft": null,
+      "header_ok": true,
+      "header": {
+        "needs_answer": false,
+        "needs_search": false,
+        "search_query": ""
+      },
+      "expected_needs_answer": false,
+      "think_tag_in_content": false
+    }
+  ],
+  "requests_used": 40,
+  "finished_at": "2026-11-28T11:24:34+0000"
+}

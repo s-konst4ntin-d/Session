@@ -1,0 +1,39 @@
+# Настройки SearXNG для сервера помощника (задача 02, PLAN.md «Этап 0. SearXNG»).
+# JSON-формат включён (нужен поисковому API этапа 2), язык по умолчанию — русский.
+# SEARXNG_SECRET передаётся в контейнер через env_file и переопределяет
+# server.secret_key. Подстановку ${...} сам SearXNG в этом файле не выполняет.
+
+use_default_settings: true
+
+general:
+  instance_name: "session-searxng"
+  # Нужен некоторым встроенным движкам (wikipedia, wikidata, openstreetmap).
+  contact_url: "http://127.0.0.1:8888/"
+  debug: false
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "ru"
+  formats:
+    - html
+    - json
+
+server:
+  # Внутри контейнера слушаем все интерфейсы; наружу хоста порт не публикуется
+  # (в compose проброс только на 127.0.0.1).
+  bind_address: "0.0.0.0"
+  port: 8080
+  # Значение задаёт переменная окружения SEARXNG_SECRET (см. deploy/compose.yml).
+  secret_key: "change-me-via-SEARXNG_SECRET"
+  limiter: false
+  image_proxy: false
+  method: "GET"
+
+ui:
+  static_use_hash: true
+  default_locale: "ru"
+  query_in_title: false
+  infinite_scroll: false
+  theme_args:
+    simple_style: auto

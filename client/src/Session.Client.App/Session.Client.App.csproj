@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Session</AssemblyName>
+    <ApplicationTitle>Session</ApplicationTitle>
+    <!-- Только русская локализация системных ресурсов: без десятков каталогов языков в публикации -->
+    <SatelliteResourceLanguages>ru</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Session.Client.Core\Session.Client.Core.csproj" />
+    <ProjectReference Include="..\Session.Client.Windows\Session.Client.Windows.csproj" />
+  </ItemGroup>
+
+</Project>

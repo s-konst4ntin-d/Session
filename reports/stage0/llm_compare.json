@@ -1,0 +1,1086 @@
+{
+  "script": "llm_latency.py",
+  "mode": "compare",
+  "base": "https://llm-gateway.example.com/v1",
+  "started_at": "2026-11-25T16:28:43+0000",
+  "models": {
+    "all_models": [
+      "claude-3-5-haiku-20241022",
+      "claude-3-7-sonnet-20250219",
+      "claude-fable-5",
+      "claude-fable-5-1",
+      "claude-fable-5-2",
+      "claude-haiku-4-5-20251001",
+      "claude-haiku-5-5",
+      "claude-opus-4-1-20250805",
+      "claude-opus-4-20250514",
+      "claude-opus-4-5-20251101",
+      "claude-opus-4-6",
+      "claude-opus-4-7",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-opus-5-5",
+      "claude-sonnet-4-20250514",
+      "claude-sonnet-4-5-20250929",
+      "claude-sonnet-4-6",
+      "claude-sonnet-5",
+      "claude-sonnet-5-5",
+      "codex-auto-review",
+      "cx/gpt-6-astra",
+      "cx/gpt-6-luna",
+      "cx/gpt-6-sol",
+      "cx/gpt-6.1-sol",
+      "deepseek/deepseek-v4-pro",
+      "deepseek/deepseek-v4.1-flash",
+      "gpt-5.6-luna",
+      "gpt-5.6-terra",
+      "gpt-6-chat-thinking",
+      "gpt-6-luna",
+      "gpt-6.1-sol",
+      "gpt-image-1.5",
+      "gpt-image-2",
+      "gpt-image-2.5",
+      "gpt-image-2.5-flare",
+      "gpt-image-2.5-sunburst",
+      "gsho-asr",
+      "gsho-asr-cpu",
+      "gsho-chat",
+      "gsho-diarization",
+      "gsho-embed-text",
+      "gsho-embed-vision",
+      "gsho-extract",
+      "gsho-ocr",
+      "gsho-ocr-vl",
+      "gsho-rerank",
+      "kimi-k2",
+      "kimi-k2-thinking",
+      "kimi-k2.5",
+      "kimi-k2.6",
+      "kimi-k2.7-code",
+      "kimi-k2.7-code-highspeed",
+      "kimi-k2.8",
+      "kimi-k2.8-code",
+      "kimi-k3",
+      "kimi-k3-256k",
+      "kimi-k3.1-pro",
+      "kimi-k3.1-pro-highspeed",
+      "mimo-v2.6-pro",
+      "minimax/minimax-m3",
+      "moonshotai/kimi-k3",
+      "qwen3.8-flash-next",
+      "x-ai/grok-4.7",
+      "xiaomi/mimo-v2.6-flash",
+      "z-ai/glm-5.3"
+    ],
+    "kimi_models": [
+      "kimi-k2",
+      "kimi-k2-thinking",
+      "kimi-k2.5",
+      "kimi-k2.6",
+      "kimi-k2.7-code",
+      "kimi-k2.7-code-highspeed",
+      "kimi-k2.8",
+      "kimi-k2.8-code",
+      "kimi-k3",
+      "kimi-k3-256k",
+      "kimi-k3.1-pro",
+      "kimi-k3.1-pro-highspeed",
+      "moonshotai/kimi-k3"
+    ],
+    "has_kimi_k3": true
+  },
+  "compare": {
+    "kimi-k3": {
+      "summary": {
+        "requests": 10,
+        "ok": 10,
+        "errors": 0,
+        "empty": 0,
+        "ttft_s": {
+          "min": 2.319390960969031,
+          "mean": 6.673686157073826,
+          "p50": 5.722696099546738,
+          "p95": 13.527534942969215,
+          "max": 14.510704591870308
+        },
+        "first_event_s": {
+          "min": 2.2183064371347427,
+          "mean": 2.9853186250897124,
+          "p50": 2.3747070805402473,
+          "p95": 5.625631831435024,
+          "max": 7.593527164077386
+        },
+        "total_s": {
+          "min": 4.880126082804054,
+          "mean": 8.983939188951627,
+          "p50": 8.070523002534173,
+          "p95": 13.698943322198467,
+          "max": 14.821609323844314
+        },
+        "tokens_per_s": {
+          "min": 42.270332628301304,
+          "mean": 218.45816747687127,
+          "p50": 46.466557378996804,
+          "p95": 746.7407896367254,
+          "max": 909.5969941129216
+        },
+        "completion_tokens_per_s": {
+          "min": 45.29949193529801,
+          "mean": 444.61897888024146,
+          "p50": 52.064937786104856,
+          "p95": 1537.815289355343,
+          "max": 1553.5305523763561
+        },
+        "usage_mean": {
+          "prompt_tokens": 2866,
+          "completion_tokens": 262,
+          "reasoning_tokens": 105
+        }
+      },
+      "runs": [
+        {
+          "index": 0,
+          "question": "Как у нас обстоят дела с миграцией базы данных на новый кластер?",
+          "ttft": 9.256564955925569,
+          "first_event": 2.4389937550295144,
+          "total": 9.44675907609053,
+          "tokens_out": 67,
+          "reasoning_tokens_out": 36,
+          "chars_out": 400,
+          "tok_per_s": 909.5969941129216,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 288,
+            "prompt_tokens": 2868,
+            "total_tokens": 3156,
+            "completion_tokens_details": {
+              "reasoning_tokens": 115
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2868
+            }
+          },
+          "completion_tok_per_s": 1514.2423948238234
+        },
+        {
+          "index": 1,
+          "question": "Когда планируешь закончить ревью моего пул-реквеста?",
+          "ttft": 14.510704591870308,
+          "first_event": 2.29253530385904,
+          "total": 14.821609323844314,
+          "tokens_out": 26,
+          "reasoning_tokens_out": 156,
+          "chars_out": 195,
+          "tok_per_s": 279.82848458953,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 483,
+            "prompt_tokens": 2867,
+            "total_tokens": 3350,
+            "completion_tokens_details": {
+              "reasoning_tokens": 396
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2867
+            }
+          },
+          "completion_tok_per_s": 1553.5305523763561
+        },
+        {
+          "index": 2,
+          "question": "Что решили по поводу нового тарифа для корпоративных клиентов?",
+          "ttft": 3.6375261668581516,
+          "first_event": 3.22042642487213,
+          "total": 7.091485265875235,
+          "tokens_out": 54,
+          "reasoning_tokens_out": 6,
+          "chars_out": 357,
+          "tok_per_s": 42.270332628301304,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 163,
+            "prompt_tokens": 2866,
+            "total_tokens": 3029,
+            "completion_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2866
+            }
+          },
+          "completion_tok_per_s": 47.19222067406241
+        },
+        {
+          "index": 3,
+          "question": "Можешь напомнить, какой у нас лимит на количество запросов в минуту?",
+          "ttft": 2.319390960969031,
+          "first_event": 2.310227377805859,
+          "total": 4.880126082804054,
+          "tokens_out": 41,
+          "reasoning_tokens_out": 1,
+          "chars_out": 253,
+          "tok_per_s": 44.12795335076444,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 116,
+            "prompt_tokens": 2871,
+            "total_tokens": 2987,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2871
+            }
+          },
+          "completion_tok_per_s": 45.29949193529801
+        },
+        {
+          "index": 4,
+          "question": "Как настроить автоматический бэкап на продовом сервере?",
+          "ttft": 3.657019834034145,
+          "first_event": 2.31042040605098,
+          "total": 7.996423882897943,
+          "tokens_out": 73,
+          "reasoning_tokens_out": 16,
+          "chars_out": 530,
+          "tok_per_s": 49.77642034890852,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 262,
+            "prompt_tokens": 2863,
+            "total_tokens": 3125,
+            "completion_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2863
+            }
+          },
+          "completion_tok_per_s": 60.376954312102
+        },
+        {
+          "index": 5,
+          "question": "Почему вчера упал сервис уведомлений, разобрались уже?",
+          "ttft": 2.826143925078213,
+          "first_event": 2.2183064371347427,
+          "total": 6.608665757114068,
+          "tokens_out": 66,
+          "reasoning_tokens_out": 9,
+          "chars_out": 400,
+          "tok_per_s": 45.73668247854812,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 192,
+            "prompt_tokens": 2868,
+            "total_tokens": 3060,
+            "completion_tokens_details": {
+              "reasoning_tokens": 19
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2868
+            }
+          },
+          "completion_tok_per_s": 50.75978633457363
+        },
+        {
+          "index": 6,
+          "question": "Какие метрики мы смотрим перед релизом новой версии?",
+          "ttft": 7.788372365059331,
+          "first_event": 2.7348452841397375,
+          "total": 8.144622122170404,
+          "tokens_out": 69,
+          "reasoning_tokens_out": 19,
+          "chars_out": 439,
+          "tok_per_s": 502.4564829224315,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 2863,
+            "total_tokens": 3088,
+            "completion_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2863
+            }
+          },
+          "completion_tok_per_s": 631.5793779751234
+        },
+        {
+          "index": 7,
+          "question": "Сколько времени занимает полный прогон интеграционных тестов?",
+          "ttft": 2.457672734046355,
+          "first_event": 2.4576512039639056,
+          "total": 6.992859730962664,
+          "tokens_out": 82,
+          "reasoning_tokens_out": 1,
+          "chars_out": 478,
+          "tok_per_s": 45.86359948143906,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 211,
+            "prompt_tokens": 2866,
+            "total_tokens": 3077,
+            "completion_tokens_details": {
+              "reasoning_tokens": 3
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2866
+            }
+          },
+          "completion_tok_per_s": 46.525093704729045
+        },
+        {
+          "index": 8,
+          "question": "Куда мы в итоге переезжаем: в Kubernetes или остаёмся на виртуалках?",
+          "ttft": 7.957582887029275,
+          "first_event": 7.593527164077386,
+          "total": 11.530044660903513,
+          "tokens_out": 55,
+          "reasoning_tokens_out": 6,
+          "chars_out": 401,
+          "tok_per_s": 46.466557378996804,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 186,
+            "prompt_tokens": 2869,
+            "total_tokens": 3055,
+            "completion_tokens_details": {
+              "reasoning_tokens": 20
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2869
+            }
+          },
+          "completion_tok_per_s": 52.064937786104856
+        },
+        {
+          "index": 9,
+          "question": "Кто будет ответственным за документацию по новому API?",
+          "ttft": 12.325883149867877,
+          "first_event": 2.2762528939638287,
+          "total": 12.32679598685354,
+          "tokens_out": 16,
+          "reasoning_tokens_out": 140,
+          "chars_out": 274,
+          "tok_per_s": null,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 495,
+            "prompt_tokens": 2861,
+            "total_tokens": 3356,
+            "completion_tokens_details": {
+              "reasoning_tokens": 381
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2861
+            }
+          },
+          "completion_tok_per_s": null
+        }
+      ]
+    },
+    "kimi-k2.8": {
+      "summary": {
+        "requests": 10,
+        "ok": 10,
+        "errors": 0,
+        "empty": 0,
+        "ttft_s": {
+          "min": 1.6709891660138965,
+          "mean": 4.148890538979321,
+          "p50": 3.454619120573625,
+          "p95": 9.520136074686896,
+          "max": 13.389328250894323
+        },
+        "first_event_s": {
+          "min": 1.559083618922159,
+          "mean": 1.7327631391119211,
+          "p50": 1.6800283869961277,
+          "p95": 1.923140992282424,
+          "max": 1.934124216903001
+        },
+        "total_s": {
+          "min": 2.679561397060752,
+          "mean": 4.861938813980669,
+          "p50": 4.214851713040844,
+          "p95": 10.069962795882027,
+          "max": 13.839584292843938
+        },
+        "tokens_per_s": {
+          "min": 93.71799823414544,
+          "mean": 324.97687049889413,
+          "p50": 240.45895783847433,
+          "p95": 884.5617700995559,
+          "max": 1284.8418024038472
+        },
+        "completion_tokens_per_s": {
+          "min": 94.61913283255068,
+          "mean": 571.7983433280854,
+          "p50": 480.2880586532624,
+          "p95": 1401.2139744284377,
+          "max": 1763.5083562405744
+        },
+        "usage_mean": {
+          "prompt_tokens": 2865,
+          "completion_tokens": 265,
+          "reasoning_tokens": 117
+        }
+      },
+      "runs": [
+        {
+          "index": 0,
+          "question": "Как у нас обстоят дела с миграцией базы данных на новый кластер?",
+          "ttft": 3.264445235952735,
+          "first_event": 1.7729433421045542,
+          "total": 3.3835260439664125,
+          "tokens_out": 138,
+          "reasoning_tokens_out": 56,
+          "chars_out": 328,
+          "tok_per_s": 1284.8418024038472,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 210,
+            "prompt_tokens": 2867,
+            "total_tokens": 3077,
+            "completion_tokens_details": {
+              "reasoning_tokens": 57
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2867
+            }
+          },
+          "completion_tok_per_s": 1763.5083562405744
+        },
+        {
+          "index": 1,
+          "question": "Когда планируешь закончить ревью моего пул-реквеста?",
+          "ttft": 1.6709891660138965,
+          "first_event": 1.6709673670120537,
+          "total": 2.9110447701532394,
+          "tokens_out": 126,
+          "reasoning_tokens_out": 0,
+          "chars_out": 313,
+          "tok_per_s": 113.7045786731964,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 142,
+            "prompt_tokens": 2866,
+            "total_tokens": 3008,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2866
+            }
+          },
+          "completion_tok_per_s": 114.51099412477934
+        },
+        {
+          "index": 2,
+          "question": "Что решили по поводу нового тарифа для корпоративных клиентов?",
+          "ttft": 4.791123414877802,
+          "first_event": 1.6667459639720619,
+          "total": 5.462647632928565,
+          "tokens_out": 137,
+          "reasoning_tokens_out": 339,
+          "chars_out": 369,
+          "tok_per_s": 226.35073451440252,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 492,
+            "prompt_tokens": 2865,
+            "total_tokens": 3357,
+            "completion_tokens_details": {
+              "reasoning_tokens": 340
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2865
+            }
+          },
+          "completion_tok_per_s": 732.6615880334607
+        },
+        {
+          "index": 3,
+          "question": "Можешь напомнить, какой у нас лимит на количество запросов в минуту?",
+          "ttft": 3.9686538169626147,
+          "first_event": 1.559083618922159,
+          "total": 4.332798701012507,
+          "tokens_out": 88,
+          "reasoning_tokens_out": 245,
+          "chars_out": 216,
+          "tok_per_s": 282.8544475332728,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 349,
+            "prompt_tokens": 2870,
+            "total_tokens": 3219,
+            "completion_tokens_details": {
+              "reasoning_tokens": 246
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2870
+            }
+          },
+          "completion_tok_per_s": 958.4097299913806
+        },
+        {
+          "index": 4,
+          "question": "Как настроить автоматический бэкап на продовом сервере?",
+          "ttft": 3.5351289650425315,
+          "first_event": 1.934124216903001,
+          "total": 4.575604904908687,
+          "tokens_out": 160,
+          "reasoning_tokens_out": 123,
+          "chars_out": 418,
+          "tok_per_s": 168.1922601905736,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 299,
+            "prompt_tokens": 2862,
+            "total_tokens": 3161,
+            "completion_tokens_details": {
+              "reasoning_tokens": 124
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2862
+            }
+          },
+          "completion_tok_per_s": 287.36849026846573
+        },
+        {
+          "index": 5,
+          "question": "Почему вчера упал сервис уведомлений, разобрались уже?",
+          "ttft": 3.3741092761047184,
+          "first_event": 1.682569107040763,
+          "total": 4.09690472506918,
+          "tokens_out": 169,
+          "reasoning_tokens_out": 137,
+          "chars_out": 442,
+          "tok_per_s": 254.56718116254615,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 322,
+            "prompt_tokens": 2867,
+            "total_tokens": 3189,
+            "completion_tokens_details": {
+              "reasoning_tokens": 138
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2867
+            }
+          },
+          "completion_tok_per_s": 445.49256703445576
+        },
+        {
+          "index": 6,
+          "question": "Какие метрики мы смотрим перед релизом новой версии?",
+          "ttft": 3.7544318318832666,
+          "first_event": 1.6774876669514924,
+          "total": 4.397046024911106,
+          "tokens_out": 188,
+          "reasoning_tokens_out": 127,
+          "chars_out": 468,
+          "tok_per_s": 315.8971622514502,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 331,
+            "prompt_tokens": 2862,
+            "total_tokens": 3193,
+            "completion_tokens_details": {
+              "reasoning_tokens": 128
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2862
+            }
+          },
+          "completion_tok_per_s": 515.083550272069
+        },
+        {
+          "index": 7,
+          "question": "Сколько времени занимает полный прогон интеграционных тестов?",
+          "ttft": 13.389328250894323,
+          "first_event": 1.6230586860328913,
+          "total": 13.839584292843938,
+          "tokens_out": 163,
+          "reasoning_tokens_out": 132,
+          "chars_out": 411,
+          "tok_per_s": 395.3306195054208,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 311,
+            "prompt_tokens": 2865,
+            "total_tokens": 3176,
+            "completion_tokens_details": {
+              "reasoning_tokens": 133
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2865
+            }
+          },
+          "completion_tok_per_s": 690.7181048662128
+        },
+        {
+          "index": 8,
+          "question": "Куда мы в итоге переезжаем: в Kubernetes или остаёмся на виртуалках?",
+          "ttft": 1.9097379210870713,
+          "first_event": 1.9097170510794967,
+          "total": 2.679561397060752,
+          "tokens_out": 73,
+          "reasoning_tokens_out": 0,
+          "chars_out": 186,
+          "tok_per_s": 114.31192052008637,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 89,
+            "prompt_tokens": 2868,
+            "total_tokens": 2957,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2868
+            }
+          },
+          "completion_tok_per_s": 115.61091961690553
+        },
+        {
+          "index": 9,
+          "question": "Кто будет ответственным за документацию по новому API?",
+          "ttft": 1.8309575109742582,
+          "first_event": 1.8309343711007386,
+          "total": 2.9406696469523013,
+          "tokens_out": 89,
+          "reasoning_tokens_out": 0,
+          "chars_out": 220,
+          "tok_per_s": 93.71799823414544,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 105,
+            "prompt_tokens": 2861,
+            "total_tokens": 2966,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2816
+            }
+          },
+          "completion_tok_per_s": 94.61913283255068
+        }
+      ]
+    },
+    "kimi-k2.5": {
+      "summary": {
+        "requests": 10,
+        "ok": 10,
+        "errors": 0,
+        "empty": 0,
+        "ttft_s": {
+          "min": 1.5936214590910822,
+          "mean": 3.06439888025634,
+          "p50": 3.2563845430267975,
+          "p95": 3.912371599010658,
+          "max": 3.9520312298554927
+        },
+        "first_event_s": {
+          "min": 1.5582993340212852,
+          "mean": 1.7238865356426687,
+          "p50": 1.6335853289347142,
+          "p95": 2.146889235591516,
+          "max": 2.255078147863969
+        },
+        "total_s": {
+          "min": 2.7305929409340024,
+          "mean": 3.751171876769513,
+          "p50": 3.852187477517873,
+          "p95": 4.68057447129395,
+          "max": 5.0981861560139805
+        },
+        "tokens_per_s": {
+          "min": 113.4098530921698,
+          "mean": 327.3681193382082,
+          "p50": 291.1525094258689,
+          "p95": 700.8702235642728,
+          "max": 730.7483814900468
+        },
+        "completion_tokens_per_s": {
+          "min": 113.99746891130022,
+          "mean": 531.7949026882485,
+          "p50": 493.57295075070704,
+          "p95": 1196.863719584061,
+          "max": 1455.142429228006
+        },
+        "usage_mean": {
+          "prompt_tokens": 2865,
+          "completion_tokens": 226,
+          "reasoning_tokens": 79
+        }
+      },
+      "runs": [
+        {
+          "index": 0,
+          "question": "Как у нас обстоят дела с миграцией базы данных на новый кластер?",
+          "ttft": 3.3337981118820608,
+          "first_event": 1.594985606847331,
+          "total": 3.8481644939165562,
+          "tokens_out": 147,
+          "reasoning_tokens_out": 107,
+          "chars_out": 402,
+          "tok_per_s": 314.9505987526526,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 270,
+            "prompt_tokens": 2867,
+            "total_tokens": 3137,
+            "completion_tokens_details": {
+              "reasoning_tokens": 108
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2867
+            }
+          },
+          "completion_tok_per_s": 524.9176645877543
+        },
+        {
+          "index": 1,
+          "question": "Когда планируешь закончить ревью моего пул-реквеста?",
+          "ttft": 2.9963221589569002,
+          "first_event": 1.62729206494987,
+          "total": 3.218935025855899,
+          "tokens_out": 61,
+          "reasoning_tokens_out": 46,
+          "chars_out": 158,
+          "tok_per_s": 341.39985284175805,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 123,
+            "prompt_tokens": 2866,
+            "total_tokens": 2989,
+            "completion_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2866
+            }
+          },
+          "completion_tok_per_s": 552.5287092044242
+        },
+        {
+          "index": 2,
+          "question": "Что решили по поводу нового тарифа для корпоративных клиентов?",
+          "ttft": 3.9520312298554927,
+          "first_event": 2.255078147863969,
+          "total": 4.109404140850529,
+          "tokens_out": 100,
+          "reasoning_tokens_out": 113,
+          "chars_out": 242,
+          "tok_per_s": 730.7483814900468,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 229,
+            "prompt_tokens": 2865,
+            "total_tokens": 3094,
+            "completion_tokens_details": {
+              "reasoning_tokens": 114
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2865
+            }
+          },
+          "completion_tok_per_s": 1455.142429228006
+        },
+        {
+          "index": 3,
+          "question": "Можешь напомнить, какой у нас лимит на количество запросов в минуту?",
+          "ttft": 3.86389871686697,
+          "first_event": 2.014658342814073,
+          "total": 5.0981861560139805,
+          "tokens_out": 163,
+          "reasoning_tokens_out": 131,
+          "chars_out": 410,
+          "tok_per_s": 144.2127614318201,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 310,
+            "prompt_tokens": 2870,
+            "total_tokens": 3180,
+            "completion_tokens_details": {
+              "reasoning_tokens": 132
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2870
+            }
+          },
+          "completion_tok_per_s": 251.15705642620355
+        },
+        {
+          "index": 4,
+          "question": "Как настроить автоматический бэкап на продовом сервере?",
+          "ttft": 3.7016548831015825,
+          "first_event": 1.6398785929195583,
+          "total": 4.170160189969465,
+          "tokens_out": 151,
+          "reasoning_tokens_out": 60,
+          "chars_out": 388,
+          "tok_per_s": 354.3182917388204,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 227,
+            "prompt_tokens": 2862,
+            "total_tokens": 3089,
+            "completion_tokens_details": {
+              "reasoning_tokens": 61
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2862
+            }
+          },
+          "completion_tok_per_s": 484.5195917151339
+        },
+        {
+          "index": 5,
+          "question": "Почему вчера упал сервис уведомлений, разобрались уже?",
+          "ttft": 3.2176116269547492,
+          "first_event": 1.5582993340212852,
+          "total": 3.933940669056028,
+          "tokens_out": 148,
+          "reasoning_tokens_out": 148,
+          "chars_out": 377,
+          "tok_per_s": 227.5490597475372,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 312,
+            "prompt_tokens": 2867,
+            "total_tokens": 3179,
+            "completion_tokens_details": {
+              "reasoning_tokens": 149
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2867
+            }
+          },
+          "completion_tok_per_s": 435.5540284738135
+        },
+        {
+          "index": 6,
+          "question": "Какие метрики мы смотрим перед релизом новой версии?",
+          "ttft": 3.0339586508926004,
+          "first_event": 1.621146717807278,
+          "total": 3.250711060827598,
+          "tokens_out": 129,
+          "reasoning_tokens_out": 46,
+          "chars_out": 334,
+          "tok_per_s": 664.3524749883267,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 191,
+            "prompt_tokens": 2862,
+            "total_tokens": 3053,
+            "completion_tokens_details": {
+              "reasoning_tokens": 47
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2862
+            }
+          },
+          "completion_tok_per_s": 881.18974113035
+        },
+        {
+          "index": 7,
+          "question": "Сколько времени занимает полный прогон интеграционных тестов?",
+          "ttft": 1.5936214590910822,
+          "first_event": 1.5935980691574514,
+          "total": 3.2954136291518807,
+          "tokens_out": 178,
+          "reasoning_tokens_out": 0,
+          "chars_out": 443,
+          "tok_per_s": 113.4098530921698,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 194,
+            "prompt_tokens": 2865,
+            "total_tokens": 3059,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2865
+            }
+          },
+          "completion_tok_per_s": 113.99746891130022
+        },
+        {
+          "index": 8,
+          "question": "Куда мы в итоге переезжаем: в Kubernetes или остаёмся на виртуалках?",
+          "ttft": 3.2951574590988457,
+          "first_event": 1.6780161950737238,
+          "total": 3.85621046111919,
+          "tokens_out": 135,
+          "reasoning_tokens_out": 131,
+          "chars_out": 363,
+          "tok_per_s": 267.35442009908525,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 282,
+            "prompt_tokens": 2868,
+            "total_tokens": 3150,
+            "completion_tokens_details": {
+              "reasoning_tokens": 132
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2868
+            }
+          },
+          "completion_tok_per_s": 502.6263097862802
+        },
+        {
+          "index": 9,
+          "question": "Кто будет ответственным за документацию по новому API?",
+          "ttft": 1.6559345058631152,
+          "first_event": 1.6559122849721462,
+          "total": 2.7305929409340024,
+          "tokens_out": 109,
+          "reasoning_tokens_out": 0,
+          "chars_out": 264,
+          "tok_per_s": 115.38549919986497,
+          "ok": true,
+          "empty": false,
+          "json_ok": null,
+          "error": "",
+          "response_format_supported": null,
+          "usage": {
+            "completion_tokens": 125,
+            "prompt_tokens": 2860,
+            "total_tokens": 2985,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 2860
+            }
+          },
+          "completion_tok_per_s": 116.31602741921873
+        }
+      ]
+    }
+  },
+  "finished_at": "2026-11-25T16:31:39+0000",
+  "speed_recalculated_offline": "usage/(total-ttft); reasoning вычтен; интервалы <0,1 с исключены как пакетный SSE"
+}

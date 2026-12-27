@@ -1,0 +1,141 @@
+{
+ "label": "v2_final_factual",
+ "model": "qwen3.8-flash-next",
+ "rows": [
+  {
+   "kind": "factual",
+   "text_head": "Как решения Конституционного Суда РФ и Верховного Суда РФ вл",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 117,
+   "header_s": 1.2865001820027828,
+   "first_text_s": 1.2865019422024488,
+   "total_s": 2.76,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"влияние решений Конституци"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какой срок исковой давности установлен Гражданским кодексом ",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 43,
+   "header_s": 1.0137264020740986,
+   "first_text_s": 1.0137274418957531,
+   "total_s": 1.546,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"срок исковой давности Граж"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Что такое индекс в базе данных и как он работает?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 48,
+   "header_s": 0.9880275591276586,
+   "first_text_s": 0.9880282902158797,
+   "total_s": 1.541,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"что такое индекс в базе да"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какие нормативные акты регулируют обработку персональных дан",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 68,
+   "header_s": 0.9973854529671371,
+   "first_text_s": 0.9973858222365379,
+   "total_s": 1.577,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"нормативные акты регулирую"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Приведите примеры из судебной практики по защите прав потреб",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 50,
+   "header_s": 0.9673251369968057,
+   "first_text_s": 0.9673260268755257,
+   "total_s": 1.736,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"примеры судебной практики "
+  },
+  {
+   "kind": "factual",
+   "text_head": "Когда вступил в силу Федеральный закон о персональных данных",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 64,
+   "header_s": 0.9771906756795943,
+   "first_text_s": 0.9771914659067988,
+   "total_s": 1.276,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"дата вступления в силу Фед"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Как работает протокол TLS при установке соединения?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 51,
+   "header_s": 0.9769916371442378,
+   "first_text_s": 0.9769921870902181,
+   "total_s": 1.822,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"процесс установки соединен"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Какая статистика по безработице в России за прошлый год?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 46,
+   "header_s": 1.0846459870226681,
+   "first_text_s": 1.0846464969217777,
+   "total_s": 1.787,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"статистика безработицы в Р"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Дайте определение понятия «добросовестный приобретатель» по ",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 63,
+   "header_s": 1.1116343322210014,
+   "first_text_s": 1.1116350921802223,
+   "total_s": 1.65,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"определение добросовестног"
+  },
+  {
+   "kind": "factual",
+   "text_head": "Как работает алгоритм консенсуса Raft и чем он отличается от",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": true,
+   "query_chars": 46,
+   "header_s": 1.0131260049529374,
+   "first_text_s": 1.0131265460513532,
+   "total_s": 2.015,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":true,\"search_query\":\"принцип работы алгоритма R"
+  }
+ ],
+ "summary": {
+  "factual_search_true": "10/10",
+  "everyday_search_false": "0/0",
+  "everyday_answer_true": "0/0",
+  "ack_answer_false": "0/0",
+  "format_valid": "10/10",
+  "first_text_s": {
+   "min": 0.9673260268755257,
+   "mean": 1.0416561311576515,
+   "p50": 1.0052561841439456,
+   "p95": 1.207811859692447,
+   "max": 1.2865019422024488
+  }
+ },
+ "requests_total_after": 40
+}

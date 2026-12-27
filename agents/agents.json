@@ -1,0 +1,19 @@
+{
+  "paseo_host": "dev-server.lan:6767",
+  "project": "/home/user/projects/Session",
+  "title_prefix": "SES",
+  "roles": {
+    "coordinator": {
+      "provider": "opencode/gateway/claude-sonnet-5-5"
+    },
+    "python-dev": {
+      "provider": "opencode/gateway/claude-sonnet-5-5"
+    },
+    "csharp-dev": {
+      "provider": "opencode/gateway/claude-sonnet-5-5"
+    },
+    "reviewer": {
+      "provider": "opencode/gateway/claude-opus-5-5"
+    }
+  }
+}

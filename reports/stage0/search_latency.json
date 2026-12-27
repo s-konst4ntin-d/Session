@@ -1,0 +1,1128 @@
+{
+  "script": "search_latency.py",
+  "base": "http://session-searxng:8080",
+  "budget_s": 2.5,
+  "pages_per_query": 3,
+  "started_at": "2026-11-25T16:53:03+0000",
+  "summary": {
+    "queries": 30,
+    "search_ok": 30,
+    "search_errors": 0,
+    "search_s": {
+      "min": 0.39591560792177916,
+      "mean": 1.007135424685354,
+      "p50": 0.7840674729086459,
+      "p95": 2.679969927226194,
+      "max": 3.0088331419974566
+    },
+    "fetch_s": {
+      "min": 0.3673571648541838,
+      "mean": 1.074917033702756,
+      "p50": 0.8221004899824038,
+      "p95": 2.4850334267364813,
+      "max": 2.5045148369390517
+    },
+    "pages_total": 88,
+    "pages_loaded": 79,
+    "pages_in_budget": 79,
+    "queries_fetch_timed_out": 2,
+    "pages_in_budget_ratio": 0.8977272727272727,
+    "pages_loaded_ratio": 0.8977272727272727
+  },
+  "queries": [
+    {
+      "index": 0,
+      "query": "PostgreSQL connection pool настройка оптимальный размер",
+      "search_elapsed": 0.7317569609731436,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.8487822120077908,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/companies/spring_aio/articles/1011770/",
+          "ok": true,
+          "elapsed": 0.8486370530445129,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.ssdnodes.com/learn/lang/ru/postgres-connection-pooling-on-a-vps",
+          "ok": true,
+          "elapsed": 0.5556677228305489,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://docs.selectel.ru/managed-databases/postgresql/connection-pooler/",
+          "ok": true,
+          "elapsed": 0.5691336370073259,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "query": "как настроить автоматический бэкап PostgreSQL cron",
+      "search_elapsed": 0.6549221680033952,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 1.8520582120399922,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/articles/779520/",
+          "ok": true,
+          "elapsed": 1.0740875089541078,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://postgrespro.ru/docs/ppem/current/ppem-backup-schedules",
+          "ok": true,
+          "elapsed": 0.7166300630196929,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/595641/",
+          "ok": true,
+          "elapsed": 1.850662408163771,
+          "chars": 3583,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "query": "Kubernetes vs виртуальные машины для небольшой команды",
+      "search_elapsed": 0.6793544960673898,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.9441309529356658,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/companies/otus/articles/1103850/",
+          "ok": true,
+          "elapsed": 0.9440009428653866,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://cloud.servermall.ru/blog/docker-compose-ili-kubernetes-chto-vybrat-dlya-odnogo-prilozheniya/",
+          "ok": true,
+          "elapsed": 0.5138425440527499,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.ispsystem.ru/news/vm-docker-lxd-kubernetes-exp",
+          "ok": true,
+          "elapsed": 0.7073630320373923,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "query": "лимит запросов API best practices rate limiting",
+      "search_elapsed": 3.0080188349820673,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 2.5039514708332717,
+      "pages_in_budget": 1,
+      "fetch_timed_out": true,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://dev.wildberries.ru/knowledge-base/articles/019d49a1-28ca-7735-bf2f-98210695abc7/limity-zaprosov-wb-api",
+          "ok": false,
+          "elapsed": 0.29767420096322894,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        },
+        {
+          "url": "https://habr.com/ru/companies/ddosguard/articles/908662/",
+          "ok": true,
+          "elapsed": 0.6027833609841764,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://api7.ai/ru/blog/rate-limiting-in-api-management",
+          "ok": false,
+          "elapsed": 2.5039439008105546,
+          "chars": 0,
+          "timed_out": true,
+          "error": "budget exhausted"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "query": "как быстро добавить двухфакторную аутентификацию в веб-приложение",
+      "search_elapsed": 0.8027797311078757,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.5428433159831911,
+      "pages_in_budget": 2,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://cloud.ru/blog/kak-vnedrit-dvukhfaktornuyu-autentifikatsiyu-v-veb-prilozheniya",
+          "ok": true,
+          "elapsed": 0.5427147259470075,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/companies/cloud_ru/articles/778632/",
+          "ok": true,
+          "elapsed": 0.4613725410308689,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://journal.citilink.ru/articles/kak-nastroit-dvuhfaktornuyu-autentifikaciyu-3-prostyh-sposoba/",
+          "ok": false,
+          "elapsed": 0.3846418538596481,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "query": "Docker Compose healthcheck пример настройки",
+      "search_elapsed": 0.5924802019726485,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.7037220168858767,
+      "pages_in_budget": 2,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://fastfox.pro/blog/tutorials/docker-healthcheck-restart-policy/",
+          "ok": true,
+          "elapsed": 0.5593164879828691,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://medium.com/nuances-of-programming/%D0%BA%D0%B0%D0%BA-%D1%83%D1%81%D0%BF%D0%B5%D1%88%D0%BD%D0%BE-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83-%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%B0-%D0%B2-docker-compose-6e3b449018b7",
+          "ok": false,
+          "elapsed": 0.19276769901625812,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        },
+        {
+          "url": "https://denisit.ru/primery-sostavleniya-healthcheck/",
+          "ok": true,
+          "elapsed": 0.7023038419429213,
+          "chars": 1507,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "query": "GigaAM модель распознавания речи русский язык",
+      "search_elapsed": 0.7195458631031215,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.6638010710012168,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://developers.sber.ru/kak-v-sbere/culture/gigaAM-v3",
+          "ok": true,
+          "elapsed": 0.6636700509116054,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://aizametki.ru/speech-recognition/",
+          "ok": true,
+          "elapsed": 0.36587639013305306,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://giga.chat/blog/posts/giga-am-multilingual",
+          "ok": true,
+          "elapsed": 0.5079526389017701,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "query": "SearXNG search API JSON формат документация",
+      "search_elapsed": 0.8521639280952513,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.5602431639563292,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://docs.searxng.org/dev/search_api.html",
+          "ok": true,
+          "elapsed": 0.20716758188791573,
+          "chars": 2225,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://docs.openclaw.ai/ru/tools/searxng-search",
+          "ok": true,
+          "elapsed": 0.3000047311652452,
+          "chars": 3514,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://forum.samohosting.ru/t/searxng-vash-lichnyj-anonimnyj-poiskovyj-dvizhok/2175",
+          "ok": true,
+          "elapsed": 0.558751380071044,
+          "chars": 2380,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "query": "WASAPI захват звука процесса loopback Windows",
+      "search_elapsed": 0.815561736933887,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 1.3039696488995105,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://dtf.ru/software/5153380-kak-zapisat-zvuk-s-kompyutera",
+          "ok": true,
+          "elapsed": 0.9051081531215459,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.reddit.com/r/Reaper/comments/1q4oiz9/how_to_record_what_you_hear_output_on_windows/?tl=ru",
+          "ok": true,
+          "elapsed": 0.2491965191438794,
+          "chars": 6,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.4videosoft.com/ru/record-audio/audacity-audio-recording.html",
+          "ok": true,
+          "elapsed": 1.302430854178965,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "query": "Silero VAD параметры порог паузы",
+      "search_elapsed": 1.0403204679023474,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.8092328729107976,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://soniqo.audio/ru/guides/vad",
+          "ok": true,
+          "elapsed": 0.24099966185167432,
+          "chars": 3627,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/537274/",
+          "ok": true,
+          "elapsed": 0.8082821678835899,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://docs.georgy.dev/ru/runtime-audio-importer/voice-activity-detection/",
+          "ok": true,
+          "elapsed": 0.33649363089352846,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "query": "FastAPI WebSocket авторизация токен пример",
+      "search_elapsed": 0.7760168509557843,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.5407602749764919,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://fastapi.tiangolo.com/ru/advanced/websockets/",
+          "ok": true,
+          "elapsed": 0.3688825380522758,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://fastapi.tiangolo.com/ru/tutorial/security/simple-oauth2/",
+          "ok": true,
+          "elapsed": 0.539789228932932,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://talanto.work/interview-prep/websockets",
+          "ok": true,
+          "elapsed": 0.49049193994142115,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "query": "Caddy reverse proxy автоматический HTTPS настройка",
+      "search_elapsed": 0.5628340330440551,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 2.4619113728404045,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://learn.microsoft.com/ru-ru/azure/container-instances/container-instances-container-group-automatic-ssl",
+          "ok": true,
+          "elapsed": 0.5900946131441742,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://zomro.com/rus/blog/faq/719-caddy-a-web-server-with-automatic-ssl-and-minimal-configuration",
+          "ok": true,
+          "elapsed": 0.7591260101180524,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://alexhost.com/ru/info/create-and-build-simple-reverse-proxy-with-caddy/",
+          "ok": true,
+          "elapsed": 2.460141560062766,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "query": "WPF приложение поверх всех окон always on top",
+      "search_elapsed": 0.6780789529439062,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.3673571648541838,
+      "pages_in_budget": 2,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://learn.microsoft.com/ru-ru/dotnet/desktop/wpf/windows/",
+          "ok": true,
+          "elapsed": 0.3672221938613802,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.reddit.com/r/csharp/comments/mni49o/im_impressed_winforms_can_look_like_this_check/?tl=ru",
+          "ok": true,
+          "elapsed": 0.19174952409230173,
+          "chars": 6,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://ru.stackoverflow.com/questions/848405/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B5-%D0%BE%D0%BA%D0%BD%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B8-%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%B3%D0%BE-%D0%BE%D0%BA%D0%BD%D0%B0-wpf",
+          "ok": false,
+          "elapsed": 0.18295172089710832,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "query": "Kimi модель API OpenAI совместимый шлюз",
+      "search_elapsed": 0.6602504239417613,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.9743252680636942,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.kimi.ai/ru/resources/hermes-agent-api-integration",
+          "ok": true,
+          "elapsed": 0.9464942519553006,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://therouter.ai/ru/blog/kimi-k3-deepseek-v41-flash-openai-compatible-integration-guide/",
+          "ok": true,
+          "elapsed": 0.34203028911724687,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.cometapi.com/ru/how-to-use-kimi-k3-1-pro-api-complete-guide-2026/",
+          "ok": true,
+          "elapsed": 0.9727627648971975,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "query": "интеграционные тесты pytest async примеры",
+      "search_elapsed": 0.7921180948615074,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.83496810705401,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/articles/836680/",
+          "ok": true,
+          "elapsed": 0.552614385029301,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/835196/",
+          "ok": true,
+          "elapsed": 0.568264801055193,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://ast-softpro.ru/blog/testirovanie-python-prilozheniy-pytest-fixtures-i-mocking",
+          "ok": true,
+          "elapsed": 0.8331167760770768,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "query": "оптимизация медленных запросов PostgreSQL индексы",
+      "search_elapsed": 0.8916719180997461,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.625837106956169,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/companies/first/articles/1035448/",
+          "ok": true,
+          "elapsed": 0.5168009719345719,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://sql-academy.org/ru/blog/sql-query-optimization",
+          "ok": true,
+          "elapsed": 0.5362160638906062,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://hirehi.ru/blog/medlennye-sql-zaprosy-kak-analitiku-chitat-explain-analyze-i-uskorit-vyborku-bez-pomoshchi-dba",
+          "ok": true,
+          "elapsed": 0.6239024139940739,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "query": "очередь сообщений RabbitMQ vs Redis streams",
+      "search_elapsed": 0.6685060900636017,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.6058296980336308,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://statuser.cloud/blog/ocheredi-zadach-vs-strimy-kafka-rabbitmq-i-redis-streams-chto-i-kogda",
+          "ok": true,
+          "elapsed": 0.6056890378240496,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://aws.amazon.com/ru/compare/the-difference-between-rabbitmq-and-redis/",
+          "ok": true,
+          "elapsed": 0.4454107938800007,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.reddit.com/r/softwarearchitecture/comments/1kn63sj/whats_your_goto_message_queue_in_2025/?tl=ru",
+          "ok": true,
+          "elapsed": 0.18687142292037606,
+          "chars": 6,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "query": "мониторинг диска прогноз заполнения алерт",
+      "search_elapsed": 2.279021262191236,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.9864655770361423,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://voltir.tech/news/monitoring-svobodnogo-mesta-na-diske-porog-i-prognoz.html",
+          "ok": true,
+          "elapsed": 0.37994849402457476,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/694724/",
+          "ok": true,
+          "elapsed": 0.42853604396805167,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.ittelo.ru/news/prediktivnyy-monitoring-kak-predskazyvat-problemy-serverov/",
+          "ok": true,
+          "elapsed": 0.9845326258800924,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "query": "выгрузка большого отчёта в фоне очередь задач",
+      "search_elapsed": 0.907320381142199,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 1.7579430770128965,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://infostart.ru/1c/articles/2538144/",
+          "ok": true,
+          "elapsed": 1.7082715791184455,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://infostart.ru/1c/articles/622567/",
+          "ok": true,
+          "elapsed": 1.7568665919825435,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://its.1c.ru/db/erp25ltsdoc/bookmark/TaskQueue/TaskQueue",
+          "ok": true,
+          "elapsed": 1.4947232161648571,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "query": "DPAPI хранение токена Windows приложение",
+      "search_elapsed": 1.41512377304025,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.568562411936,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://comcomponent.com/ru/blog/2026/03/16/000-windows-app-secret-storage-best-practices-dpapi/",
+          "ok": true,
+          "elapsed": 0.5684381811879575,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/434514/",
+          "ok": true,
+          "elapsed": 0.4830732911359519,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://learn.microsoft.com/ru-ru/aspnet/core/security/data-protection/introduction?view=aspnetcore-10.0",
+          "ok": true,
+          "elapsed": 0.5528558839578182,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "query": "горячие клавиши глобальные WPF RegisterHotKey",
+      "search_elapsed": 0.7990598860196769,
+      "search_ok": true,
+      "results_count": 1,
+      "fetch_elapsed": 0.463160501094535,
+      "pages_in_budget": 1,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://capybro.app/ru/docs/",
+          "ok": true,
+          "elapsed": 0.46304727299138904,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "query": "ffmpeg конвертация аудио 16 кГц mono wav",
+      "search_elapsed": 0.7518547789659351,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 2.5045148369390517,
+      "pages_in_budget": 1,
+      "fetch_timed_out": true,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://wavespeed.ai/blog/ru/posts/blog-how-to-convert-audio-ffmpeg-mp3-aac-flac-wav/",
+          "ok": true,
+          "elapsed": 0.6579228250775486,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://pasqualepillitteri.it/ru/news/20981/klonirovat-golos-ii-neskolko-sekund",
+          "ok": false,
+          "elapsed": 0.3287890120409429,
+          "chars": 0,
+          "timed_out": false,
+          "error": "RemoteProtocolError"
+        },
+        {
+          "url": "https://www.yaps.ai/ru/%D0%B1%D0%BB%D0%BE%D0%B3/%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C-whisper-ai-%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BD%D0%B0-mac-%D0%B2-2026-%D0%B3%D0%BE%D0%B4%D1%83-%D1%88%D0%B0%D0%B3-%D0%B7%D0%B0-%D1%88%D0%B0%D0%B3%D0%BE%D0%BC",
+          "ok": false,
+          "elapsed": 2.504508937941864,
+          "chars": 0,
+          "timed_out": true,
+          "error": "budget exhausted"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "query": "piper TTS русский голос синтез речи командная строка",
+      "search_elapsed": 3.0088331419974566,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 2.447405942948535,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://ai-panda.ru/ai/piper-tts/",
+          "ok": true,
+          "elapsed": 1.7104147598147392,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/articles/1016060/",
+          "ok": true,
+          "elapsed": 0.5975830531679094,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://delomix.ru/piper-russian-voices/",
+          "ok": true,
+          "elapsed": 2.4455381699372083,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "query": "WER CER метрики качества распознавания речи",
+      "search_elapsed": 0.6375986570492387,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.6040892149321735,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://habr.com/ru/articles/1043102/",
+          "ok": true,
+          "elapsed": 0.60394934611395,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://www.saytowords.com/ru/blogs/Understand-WER-CER",
+          "ok": true,
+          "elapsed": 0.26872933888807893,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://huggingface.co/learn/audio-course/ru/chapter5/evaluation",
+          "ok": true,
+          "elapsed": 0.5941037558950484,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "query": "trafilatura извлечение текста из HTML Python",
+      "search_elapsed": 0.39591560792177916,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.5062212748453021,
+      "pages_in_budget": 2,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://docs-python.ru/packages/modul-trafilatura-python/",
+          "ok": true,
+          "elapsed": 0.5060921460390091,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://docs-python.ru/packages/modul-trafilatura-python/kompaktnaya-shpargalka-trafilatura/",
+          "ok": false,
+          "elapsed": 0.3477019260171801,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        },
+        {
+          "url": "https://docs-python.ru/packages/modul-trafilatura-python/brief-description/",
+          "ok": true,
+          "elapsed": 0.4035860358271748,
+          "chars": 3243,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "query": "uv менеджер пакетов Python lock файл",
+      "search_elapsed": 0.4276699179317802,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 1.628474737983197,
+      "pages_in_budget": 2,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://purpleschool.ru/knowledge-base/python/modules/uv-package-manager",
+          "ok": true,
+          "elapsed": 1.6283350980374962,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://linuxmint.su/2026/11/01/uv-menedzher-python-paketov-i-okruzhenij/",
+          "ok": true,
+          "elapsed": 0.5212289539631456,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://docs-python.ru/other/instrumenty-upravleniya-okruzheniem/uv-menedzher-paketov-proektov/",
+          "ok": false,
+          "elapsed": 0.11824641400016844,
+          "chars": 0,
+          "timed_out": false,
+          "error": "HTTPStatusError"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "query": "nginx limit_req zone настройка ограничения запросов",
+      "search_elapsed": 1.0722365751862526,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.7088658851571381,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.acrit-studio.ru/pantry-programmer/knowledge-base/instruktsiya-po-ogranicheniyu-zaprosov-v-nginx-i-nginx/",
+          "ok": true,
+          "elapsed": 0.46531917387619615,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/companies/slurm/articles/329876/",
+          "ok": true,
+          "elapsed": 0.7075781209859997,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "http://nginx.org/ru/docs/http/ngx_http_limit_req_module.html",
+          "ok": true,
+          "elapsed": 0.15055933292023838,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "query": "grafana alert линейный прогноз заполнения диска",
+      "search_elapsed": 0.6936809571925551,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.9614310299511999,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.ittelo.ru/news/sbor-i-vizualizatsiya-metrik-serverov-prometheus-i-grafana/",
+          "ok": true,
+          "elapsed": 0.9613123110029846,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://habr.com/ru/companies/netologyru/articles/1068796/",
+          "ok": true,
+          "elapsed": 0.5365944420918822,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://voltir.tech/news/monitoring-svobodnogo-mesta-na-diske-porog-i-prognoz.html",
+          "ok": true,
+          "elapsed": 0.3152654292061925,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "query": "OAuth 2.0 PKCE flow для десктопного приложения",
+      "search_elapsed": 1.4582123539876193,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 0.7316188430413604,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://gitverse.ru/docs/developers/apps/docs/authorizing-oauth-apps",
+          "ok": true,
+          "elapsed": 0.4234741651453078,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://yandex.cloud/ru/blog/secure-oidc-authentication-identity-hub",
+          "ok": true,
+          "elapsed": 0.6770670760888606,
+          "chars": 0,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://cloud.ru/blog/chto-takoye-protokol-avtorizatsii",
+          "ok": true,
+          "elapsed": 0.7295625889673829,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "query": "согласие на запись звонка персональные данные закон",
+      "search_elapsed": 1.4411546948831528,
+      "search_ok": true,
+      "results_count": 20,
+      "fetch_elapsed": 1.2350337479729205,
+      "pages_in_budget": 3,
+      "fetch_timed_out": false,
+      "error": "",
+      "pages": [
+        {
+          "url": "https://www.consultant.ru/law/podborki/zapis_telefonnogo_razgovora_personalnye_dannye/",
+          "ok": true,
+          "elapsed": 0.40746386093087494,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://telecom.perm.ru/2025/06/neobhodimo-li-pri-audiozapisi-telefonnyih-razgovorov-poluchat-pismennoe-soglasie-subekta-na-obrabotku-ego-biometricheskih-personalnyih-dannyih/",
+          "ok": true,
+          "elapsed": 0.4181213059928268,
+          "chars": 1773,
+          "timed_out": false,
+          "error": ""
+        },
+        {
+          "url": "https://forum.garant.ru/?read,7,2474266",
+          "ok": true,
+          "elapsed": 1.2327715582214296,
+          "chars": 4000,
+          "timed_out": false,
+          "error": ""
+        }
+      ]
+    }
+  ]
+}

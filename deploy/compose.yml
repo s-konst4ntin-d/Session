@@ -1,0 +1,76 @@
+# Docker Compose сервера помощника этапа 2. Наружу открыт только Caddy.
+# SearXNG доступен приложению только по внутреннему имени searxng:8080.
+name: session
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    env_file:
+      - ../.env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8765
+    expose:
+      - "8765"
+    depends_on:
+      - searxng
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+  caddy:
+    image: caddy:2.10-alpine
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:-localhost}
+      TLS_DIRECTIVE: ${TLS_DIRECTIVE:-internal}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    ports:
+      - "${HTTPS_PORT:-8443}:443"
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+  searxng:
+    # Зафиксирован локально проверенный образ (версия из OCI-метки:
+    # 2026.11.23-a7163d091), чтобы перезапуск не подтянул другую версию.
+    image: searxng/searxng@sha256:a7fc607aa6723f5a8982105bcc5ffba4d1b9fc7c6922a31a88d6e4cba49ef12a
+    container_name: session-searxng
+    volumes:
+      - ./searxng:/etc/searxng:rw
+    environment:
+      # Compose читает deploy/.env автоматически. В контейнер передаётся ТОЛЬКО
+      # этот секрет: корневой .env с AI_API_KEY сюда не подключается.
+      SEARXNG_SECRET: ${SEARXNG_SECRET:?задайте SEARXNG_SECRET в deploy/.env}
+    expose:
+      # Порт не публикуется на хост: поиск вызывается только внутри compose.
+      - "8080"
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+volumes:
+  caddy_data:
+  caddy_config:

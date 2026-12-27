@@ -1,0 +1,27 @@
+{
+  "manifest": "/work/data/wer/manifest.tsv",
+  "samples": 42,
+  "errors": 0,
+  "channels": {
+    "remote": {
+      "samples": 15,
+      "errors": 0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "numbers": null,
+      "latin": null
+    },
+    "mic": {
+      "samples": 27,
+      "errors": 0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "numbers": null,
+      "latin": null
+    }
+  },
+  "wer": 0.0,
+  "cer": 0.0,
+  "numbers": null,
+  "latin": null
+}

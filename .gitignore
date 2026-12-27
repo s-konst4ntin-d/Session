@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# .NET
+bin/
+obj/
+client/dist/
+*.user
+.vs/
+
+# Аудио и данные реальных звонков — только локально на сервере
+data/
+
+# Отчёты сессий Paseo
+agents/reports/
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

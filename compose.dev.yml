@@ -1,0 +1,61 @@
+# Окружение разработки агентов: сборка, тесты, замеры. Не для продакшена (см. deploy/).
+# Python: docker compose -f compose.dev.yml run --rm py uv run pytest
+# .NET:   docker compose -f compose.dev.yml run --rm dotnet dotnet test Session.Client.sln
+name: session-dev
+
+services:
+  py:
+    image: ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+    user: "1000:1000"
+    working_dir: /work/server
+    volumes:
+      - .:/work
+      - uv-cache:/cache/uv
+    environment:
+      HOME: /tmp
+      UV_CACHE_DIR: /cache/uv
+      UV_PROJECT_ENVIRONMENT: /tmp/venv
+      UV_LINK_MODE: copy
+      PYTHONDONTWRITEBYTECODE: "1"
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "127.0.0.1:8765:8765"
+
+  # Отдельный SearXNG для тестов и замеров из py (проект session-dev; не связан
+  # с проектом session и контейнером пользователя session-searxng).
+  # Запуск:  docker compose -f compose.dev.yml --profile search up -d searxng
+  # Стоп:    docker compose -f compose.dev.yml --profile search down
+  # Адрес из py: http://searxng:8080 (порт на хост не публикуется).
+  searxng:
+    profiles: ["search"]
+    # Тот же закреплённый образ, что в deploy/compose.yml.
+    image: searxng/searxng@sha256:a7fc607aa6723f5a8982105bcc5ffba4d1b9fc7c6922a31a88d6e4cba49ef12a
+    container_name: session-dev-searxng
+    volumes:
+      - ./deploy/searxng:/etc/searxng:ro
+    environment:
+      # Только для dev: контейнер не публикуется наружу, это не боевой секрет.
+      SEARXNG_SECRET: dev-only-searxng-secret-not-for-production
+    expose:
+      - "8080"
+
+  dotnet:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    user: "1000:1000"
+    working_dir: /work/client
+    volumes:
+      - .:/work
+      - nuget-cache:/cache/nuget
+    environment:
+      HOME: /tmp
+      DOTNET_CLI_HOME: /tmp
+      NUGET_PACKAGES: /cache/nuget
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "1"
+      DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1"
+
+volumes:
+  uv-cache:
+  nuget-cache:

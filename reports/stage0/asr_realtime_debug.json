@@ -1,0 +1,55 @@
+{
+  "base_url": "http://asr.lan:9876",
+  "duration_sec": 120.0,
+  "wall_sec": 148.1,
+  "audio_minutes": 3.4,
+  "utterances": 26,
+  "final_pause_sec": 0.7,
+  "draft_interval_sec": 1.25,
+  "remote": {
+    "finals": 19,
+    "final_latency": {
+      "min": 0.8569196259811065,
+      "mean": 1.2227066919283287,
+      "p50": 1.0146826045933324,
+      "p95": 2.179042633867876,
+      "max": 2.2380389729986803
+    },
+    "drafts": 16,
+    "draft_latency": {
+      "min": 0.17772870394401252,
+      "mean": 0.19466752851440106,
+      "p50": 0.189948356943205,
+      "p95": 0.2200260711251758,
+      "max": 0.27720027789473534
+    },
+    "empty_finals": 0,
+    "errors": 0
+  },
+  "self": {
+    "finals": 7,
+    "final_latency": {
+      "min": 0.8804319486234409,
+      "mean": 0.9544108995039959,
+      "p50": 0.9560615310165019,
+      "p95": 1.0166333539454584,
+      "max": 1.0220535327773632
+    },
+    "drafts": 0,
+    "draft_latency": null,
+    "empty_finals": 0,
+    "errors": 0
+  },
+  "queue": {
+    "dropped_drafts": 0,
+    "submitted_drafts": 16,
+    "drop_ratio": 0.0,
+    "max_pending": 0,
+    "wait_violations": 0,
+    "slot_busy_mean": 0.085
+  },
+  "slow_finals": [],
+  "p95_final_remote": 2.179042633867876,
+  "target_p95_sec": 1.5,
+  "target_met": false
+}

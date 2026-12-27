@@ -1,0 +1,93 @@
+{
+  "wave-0": {
+    "description": "Этап 0: замеры GigaAM, Kimi, SearXNG; пробник захвата звука для Windows",
+    "tasks": ["tasks/01_bench_asr.md", "tasks/02_bench_llm_search.md", "tasks/03_capture_probe.md", "tasks/wave-0_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «сделай сам» — запуск wave-0)",
+    "approved_at": "2026-11-21T00:00:00Z"
+  },
+  "wave-1": {
+    "description": "Этап 1: замер модели, протокол, сервер (WSS, VAD, очередь ASR, ответ по запросу), клиент (ядро, WPF)",
+    "tasks": ["tasks/04b_model_check.md", "tasks/04_protocol.md", "tasks/05_server_asr.md", "tasks/06_server_answer.md", "tasks/07_client_core.md", "tasks/08_client_app.md", "tasks/wave-1_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «Согласен, утверждаю wave-1»)",
+    "approved_at": "2026-11-25T18:00:00Z"
+  },
+  "wave-1b": {
+    "description": "Исправления по проверке этапа 1 на звонке: ответ на вопрос собеседника, сборка вопроса, VAD собеседника, состояние ожидания в клиенте",
+    "tasks": ["tasks/06b_answer_question_fix.md", "tasks/08b_client_answer_fix.md", "tasks/wave-1b_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «Давай на твое усмотрение, но выполняй через агентов»)",
+    "approved_at": "2026-11-26T17:30:00Z"
+  },
+  "wave-2": {
+    "description": "Этап 2: автоответ, параллельный поиск, подробности и источники",
+    "tasks": ["tasks/09_server_auto_search.md", "tasks/10_client_outputs.md", "tasks/wave-2_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «wave-2 запускай»)",
+    "approved_at": "2026-11-27T08:00:00Z"
+  },
+  "wave-2b": {
+    "description": "Исправления по проверке этапа 2 на звонке: «ага» после ответа, подробности по клавише, полный вопрос на панели, мгновенные настройки, логи",
+    "tasks": ["tasks/09b_auto_fixes.md", "tasks/10b_client_fixes.md", "tasks/wave-2b_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, результаты проверки этапа 2; исправления на усмотрение управляющего чата)",
+    "approved_at": "2026-11-28T07:45:00Z"
+  },
+  "wave-2c": {
+    "description": "Гигиена среды тестов: integration по умолчанию выключен, отдельный dev-SearXNG, не задевающий тестовый сервер",
+    "tasks": ["tasks/14_dev_test_hygiene.md", "tasks/wave-2c_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «Делай на свое усмотрение» — решение управляющего чата)",
+    "approved_at": "2026-11-28T08:40:00Z"
+  },
+  "wave-2d": {
+    "description": "Сравнение моделей ответа: локальный qwen3.8-flash-next, Claude, kimi-k2.5; провайдер без ключа; устойчивость подробностей к сбою шлюза",
+    "tasks": ["tasks/15_model_bakeoff.md", "tasks/wave-2d_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «изменить модель для ответа на qwen3.8-flash-next, claude, протестировать и позже решить»)",
+    "approved_at": "2026-11-28T11:30:00Z"
+  },
+  "wave-2e": {
+    "description": "Многофразовый вопрос после быстрого ответа (окно продолжения) и поиск/подробности на локальном Qwen",
+    "tasks": ["tasks/16_question_merge_and_search.md", "tasks/wave-2e_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «надо сделать так, чтобы ... на все [вопросы]»; «Подробности вообще не выдал»)",
+    "approved_at": "2026-11-28T15:45:00Z"
+  },
+  "wave-2f": {
+    "description": "История вопросов и ответов на время работы приложения, кнопка «История», ответ не исчезает при продолжении, поле «Собеседник» с окном продолжения",
+    "tasks": ["tasks/17_client_history.md", "tasks/wave-2f_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, «сохранялись предыдущие вопросы и ответы ... кнопку История»)",
+    "approved_at": "2026-11-28T17:40:00Z"
+  },
+  "wave-4": {
+    "description": "Этап 4: редизайн окна «Разговор» по плану пользователя (идёт перед wave-3)",
+    "tasks": ["tasks/13_client_redesign.md", "tasks/wave-4_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат, этап 2 закрыт, «Продолжай»; дизайн — по docs/design/redesign_window.md)",
+    "approved_at": "2026-11-28T18:20:00Z"
+  },
+  "wave-4b": {
+    "description": "Непрерывная речь собеседника (граница вопроса: лимит 20 с, закрытие на вопросе, монолог) и правки окна (автовысота, тёмное аварийное окно, наложение в «Истории»)",
+    "tasks": ["tasks/18_continuous_speech_and_ui_fixes.md", "tasks/wave-4b_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат 2026-11-30: решения по редизайну, «Исправь», вопрос про 20 секунд в поле собеседник)",
+    "approved_at": "2026-11-30T16:15:00Z"
+  },
+  "wave-4c": {
+    "description": "Речь «Вы» поверх собеседника и эхо не разрывают вопрос; запасная модель при перегрузке основной (hedged request)",
+    "tasks": ["tasks/19_overlap_and_fallback.md", "tasks/wave-4c_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат 2026-11-30, «Исправь»)",
+    "approved_at": "2026-11-30T17:40:00Z"
+  },
+  "wave-3": {
+    "description": "Этап 3: озвучивание, длинные разговоры, разрывы сети",
+    "tasks": ["tasks/11_server_long_session.md", "tasks/12_client_voice.md", "tasks/12b_client_resume.md", "tasks/wave-3_coordinator.md"],
+    "approved": true,
+    "approved_by": "user (чат 2026-11-30, «Длинные разговоры и обрывы связи нужны… три пункта реализуем… Озвучивание ответа»)",
+    "approved_at": "2026-11-30T18:40:00Z"
+  }
+}

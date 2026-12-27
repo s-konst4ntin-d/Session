@@ -1,0 +1,17 @@
+{
+	# Внутренний CA: сертификат доступен в именованном volume caddy_data.
+	# TLS_DIRECTIVE=internal использует внутренний CA; для ACME укажите email
+	# в TLS_DIRECTIVE и публичное имя в PUBLIC_HOST (см. deploy/.env.example).
+	admin off
+	default_sni {$PUBLIC_HOST:localhost}
+}
+
+{$PUBLIC_HOST:localhost} {
+	encode zstd gzip
+	tls {$TLS_DIRECTIVE:internal}
+	reverse_proxy app:8765
+	log {
+		# Стандартный access log содержит только путь /ws или /healthz, без токена.
+		output stdout
+	}
+}

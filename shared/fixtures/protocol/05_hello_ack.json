@@ -1,0 +1,1 @@
+{"type":"hello_ack","version":1,"session_id":"s_01JZK7F4N4E7Q3N2F7X5J4N5YV","server_time_us":0,"audio_format":"pcm16_mono_16000","frame_ms":20,"features":["request_answer","set_outputs"],"vad_pause_ms":700,"max_audio_buffer_s":30}

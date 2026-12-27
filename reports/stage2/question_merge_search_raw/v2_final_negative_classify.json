@@ -1,0 +1,141 @@
+{
+ "label": "v2_final_negative",
+ "model": "qwen3.8-flash-next",
+ "rows": [
+  {
+   "kind": "everyday",
+   "text_head": "Во сколько мы завтра созвонимся?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.9557141731493175,
+   "first_text_s": 0.9557166742160916,
+   "total_s": 1.179,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДавайте созвонимся зав"
+  },
+  {
+   "kind": "everyday",
+   "text_head": "Ты уже отправил мне презентацию?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8553158813156188,
+   "first_text_s": 0.8553173211403191,
+   "total_s": 1.009,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, я отправил презент"
+  },
+  {
+   "kind": "everyday",
+   "text_head": "Как у тебя дела, всё нормально?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8884077020920813,
+   "first_text_s": 0.8884081118740141,
+   "total_s": 1.046,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, всё хорошо. Готов "
+  },
+  {
+   "kind": "everyday",
+   "text_head": "Давай перенесём встречу на пятницу, тебе удобно?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.879995436873287,
+   "first_text_s": 0.8799968766979873,
+   "total_s": 0.967,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, пятница мне удобна"
+  },
+  {
+   "kind": "everyday",
+   "text_head": "Ты сможешь взять эту задачу на следующей неделе?",
+   "valid": true,
+   "needs_answer": true,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": 0.8844946133904159,
+   "first_text_s": 0.8844953221268952,
+   "total_s": 1.032,
+   "head": "AUTO/1 {\"needs_answer\":true,\"needs_search\":false,\"search_query\":\"\"}\nДа, я смогу взять эту "
+  },
+  {
+   "kind": "ack",
+   "text_head": "Ага.",
+   "valid": true,
+   "needs_answer": false,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 0.898,
+   "head": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}"
+  },
+  {
+   "kind": "ack",
+   "text_head": "Понятно.",
+   "valid": true,
+   "needs_answer": false,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 0.903,
+   "head": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}"
+  },
+  {
+   "kind": "ack",
+   "text_head": "Так, дальше.",
+   "valid": true,
+   "needs_answer": false,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 0.887,
+   "head": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}"
+  },
+  {
+   "kind": "ack",
+   "text_head": "Угу.",
+   "valid": true,
+   "needs_answer": false,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 0.896,
+   "head": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}"
+  },
+  {
+   "kind": "ack",
+   "text_head": "Хорошо, ясно.",
+   "valid": true,
+   "needs_answer": false,
+   "needs_search": false,
+   "query_chars": 0,
+   "header_s": null,
+   "first_text_s": null,
+   "total_s": 0.894,
+   "head": "AUTO/1 {\"needs_answer\":false,\"needs_search\":false,\"search_query\":\"\"}"
+  }
+ ],
+ "summary": {
+  "factual_search_true": "0/0",
+  "everyday_search_false": "5/5",
+  "everyday_answer_true": "5/5",
+  "ack_answer_false": "5/5",
+  "format_valid": "10/10",
+  "first_text_s": {
+   "min": 0.8553173211403191,
+   "mean": 0.8927868612110614,
+   "p50": 0.8844953221268952,
+   "p95": 0.9422549617476761,
+   "max": 0.9557166742160916
+  }
+ },
+ "requests_total_after": 60
+}
